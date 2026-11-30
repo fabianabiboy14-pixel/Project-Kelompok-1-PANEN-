@@ -20,24 +20,22 @@ Rantai pasok pangan tradisional di Indonesia masih panjang dan tidak efisien, ya
 * **Warung / Pengecer UMKM:** Pemilik warung sembako atau kelontong yang berbelanja stok pangan dan mengelola pembukuan usaha.
 * **Pemasok / Agen:** Pihak penyedia komoditas pangan yang menawarkan produknya di dalam katalog platform.
 
-### Sasaran Pengguna
-* **Warung / Pengecer UMKM:** Pemilik warung sembako atau kelontong yang berbelanja stok pangan dan mengelola pembukuan usaha.
-* **Pemasok / Agen:** Pihak penyedia komoditas pangan yang menawarkan produknya di dalam katalog platform.
-
-### Arsitektur Dual-Interface (Pengguna Sasaran)
-* **Warung / Pengecer UMKM (via Aplikasi Web/Mobile PANEN):** Membandingkan harga, melakukan pembelian kolektif, memantau stok, dan mencatat pembukuan harian secara ringan di *smartphone*.
-* **Agen / Admin:** Mengelola ketersediaan stok, memvalidasi muatan penjemputan, dan memproses pencairan dana.
-
 ## 🚀 Fitur Utama (Functional Requirements)
-**Pencatatan Usaha Multimoda & Monitoring Stok**
-   * Pencatatan pemasukan dan pengeluaran harian melalui input **Manual**, **Suara (*Voice-to-Bookkeeping*)**, dan **Foto (*Scan Nota*)**.
-   * Dilengkapi fitur monitoring stok warung dan rapor penjualan berkala.
-**Sistem Pembayaran Escrow & Riwayat Transaksi**
-   * Dana pembayaran warung ditahan sementara secara aman (*escrow*) dan otomatis cair ke petani setelah truk penjemput memvalidasi muatan.
-   * Otomatis membentuk rekam jejak transaksi digital yang dapat diunduh sebagai bukti kelayakan pengajuan kredit bank.
+1. **Katalog Produk Pangan**
+   * Menampilkan daftar lengkap komoditas pangan beserta informasi harga yang transparan, ketersediaan stok, dan detail produk layaknya platform *e-commerce* pada umumnya.
+   * Memudahkan pemilik warung membandingkan harga sebelum membeli.
+
+2. **Keranjang & Checkout**
+   * Proses pemesanan barang yang praktis mulai dari memasukkan produk ke keranjang, mengatur jumlah pesanan, hingga tahap pembayaran dan pelacakan status pesanan.
+
+3. **Pencatatan Usaha & Keuangan Warung**
+   * Fitur pembukuan harian untuk mencatat pemasukan dan pengeluaran warung secara praktis (input manual, suara, maupun *scan* nota).
+   * Dilengkapi monitoring stok serta riwayat transaksi digital yang rapi sebagai rekam jejak usaha (berguna untuk syarat pengajuan kredit bank).
+
+4. **Kisah Sukses Mitra**
+   * Halaman/bagian khusus yang menampilkan testimoni dan cerita inspiratif dari para pemilik warung maupun pemasok yang usahanya berkembang setelah menggunakan KulaKita.
 
 ## 🚫 Batasan Ruang Lingkup (Out of Scope)
-* **Manajemen Armada Logistik Internal:** Tidak membangun pelacakan GPS mandiri (menggunakan integrasi API mitra logistik kargo pihak ketiga).
-* **Penyaluran Pinjaman Langsung:** Platform hanya menyediakan laporan keuangan untuk syarat pengajuan kredit ke bank, bukan bertindak sebagai pemberi pinjaman.
-* **Fitur Tambahan Lain:** Pengiriman gabungan komunitas dan sistem *badge & quality grading*.
+* **Penyaluran Pinjaman Langsung:** Platform hanya menyediakan laporan catatan keuangan sebagai syarat pengajuan kredit ke pihak bank, bukan bertindak sebagai lembaga pemberi pinjaman.
+* **Armada Logistik Internal:** Tidak membangun sistem pelacakan GPS armada mandiri (menggunakan layanan pengiriman/mitra logistik pihak ketiga).
 
