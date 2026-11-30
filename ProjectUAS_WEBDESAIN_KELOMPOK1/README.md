@@ -4,10 +4,10 @@ Platform digital B2B yang menghubungkan hasil panen petani/pemasok langsung ke w
 
 ## 📌 Latar Belakang Masalah
 Rantai pasok pangan tradisional di Indonesia masih panjang dan tidak efisien, yang berdampak langsung pada pedagang kecil:
-**Asimetri Informasi Harga:** 68% pengecer UMKM mematok harga jual tanpa acuan data pasar yang pasti.
-**Inefisiensi Margin:** Pengecer UMKM kehilangan potensi margin keuntungan sebesar 24–45%.
-**Eksklusi Keuangan:** 68% pengecer kesulitan mengakses kredit formal dari bank karena tidak memiliki rekam jejak transaksi usaha.
-**Beban Modal Pembelian:** Kewajiban membeli dalam partai besar dari agen membebani arus kas warung harian.
+* **Asimetri Informasi Harga:** 68% pengecer UMKM mematok harga jual tanpa acuan data pasar yang pasti.
+* **Inefisiensi Margin:** Pengecer UMKM kehilangan potensi margin keuntungan sebesar 24–45%.
+* **Eksklusi Keuangan:** 68% pengecer kesulitan mengakses kredit formal dari bank karena tidak memiliki rekam jejak transaksi usaha.
+* **Beban Modal Pembelian:** Kewajiban membeli dalam partai besar dari agen membebani arus kas warung harian.
 
 ## 🎯 Tujuan Usaha & Sasaran Pengguna
 
