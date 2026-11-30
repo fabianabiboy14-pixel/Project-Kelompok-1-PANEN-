@@ -25,3 +25,6 @@ Rantai pasok pangan tradisional di Indonesia masih panjang dan tidak efisien, ya
 **Pencatatan Usaha Multimoda & Monitoring Stok**
    * Pencatatan pemasukan dan pengeluaran harian melalui input **Manual**, **Suara (*Voice-to-Bookkeeping*)**, dan **Foto (*Scan Nota*)**.
    * Dilengkapi fitur monitoring stok warung dan rapor penjualan berkala.
+**Sistem Pembayaran Escrow & Riwayat Transaksi**
+   * Dana pembayaran warung ditahan sementara secara aman (*escrow*) dan otomatis cair ke petani setelah truk penjemput memvalidasi muatan.
+   * Otomatis membentuk rekam jejak transaksi digital yang dapat diunduh sebagai bukti kelayakan pengajuan kredit bank.
