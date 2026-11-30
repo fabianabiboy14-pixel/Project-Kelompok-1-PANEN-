@@ -18,13 +18,26 @@
   --text-main: #1E241E;
   --text-muted: #666666;
 
-  /* Tipografi */
+  /* Tipografi - Font & Ukuran */
   --font-main: "Poppins", sans-serif;
-  --fs-h1: 38px;
-  --fs-h2: 22px;
-  --fs-h3: 17px;
-  --fs-body: 14px;
-  --fs-small: 12px;
+  --fs-display: 56px;
+  --fs-display-2: 40px;
+  --fs-heading: 32px;
+  --fs-heading-2: 30px;
+  --fs-subheading: 24px;
+  --fs-subheading-2: 20px;
+  --fs-paragraph-1: 18px;
+  --fs-paragraph-2: 16px;
+  --fs-label-1: 14px;
+  --fs-label-2: 12px;
+  --fs-label-3: 10px;
+
+  /* Tipografi - Font Weight */
+  --fw-extrabold: 800;
+  --fw-bold: 700;
+  --fw-semibold: 600;
+  --fw-medium: 500;
+  --fw-regular: 400;
 
   /* Bentuk & Tata Letak */
   --radius-sm: 8px;
@@ -33,7 +46,9 @@
   --container-max: 1040px;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -41,7 +56,8 @@
 
 body {
   font-family: var(--font-main);
-  font-size: var(--fs-body);
+  font-size: var(--fs-label-1);
+  font-weight: var(--fw-regular);
   color: var(--text-main);
   background-color: var(--color-white);
   line-height: 1.5;
@@ -58,12 +74,34 @@ a {
   padding: 0 24px;
 }
 
+/* Helper Font Weight */
+.fw-extrabold, .extrabold { font-weight: var(--fw-extrabold); }
+.fw-bold, .bold           { font-weight: var(--fw-bold); }
+.fw-semibold, .semibold   { font-weight: var(--fw-semibold); }
+.fw-medium, .medium       { font-weight: var(--fw-medium); }
+.fw-regular, .regular     { font-weight: var(--fw-regular); }
+
+/* Helper Ukuran Teks Sesuai Style Figma */
+.ts-display       { font-size: var(--fs-display); }
+.ts-display-2     { font-size: var(--fs-display-2); }
+.ts-heading       { font-size: var(--fs-heading); }
+.ts-heading-2     { font-size: var(--fs-heading-2); }
+.ts-subheading    { font-size: var(--fs-subheading); }
+.ts-subheading-2  { font-size: var(--fs-subheading-2); }
+.ts-paragraph-1   { font-size: var(--fs-paragraph-1); }
+.ts-paragraph-2   { font-size: var(--fs-paragraph-2); }
+.ts-label-1       { font-size: var(--fs-label-1); }
+.ts-label-2       { font-size: var(--fs-label-2); }
+.ts-label-3       { font-size: var(--fs-label-3); }
+
+/* Tombol */
 .btn {
   display: inline-block;
   padding: 13px 28px;
   border-radius: var(--radius-sm);
-  font-size: var(--fs-body);
-  font-weight: 600;
+  font-family: var(--font-main);
+  font-size: var(--fs-label-1);
+  font-weight: var(--fw-semibold);
   text-align: center;
   cursor: pointer;
 }
@@ -84,5 +122,6 @@ a {
   border: 1px solid var(--color-border);
 }
 
+/* Helper Warna Teks */
 .text-primary { color: var(--color-primary); }
 .text-muted   { color: var(--text-muted); }
