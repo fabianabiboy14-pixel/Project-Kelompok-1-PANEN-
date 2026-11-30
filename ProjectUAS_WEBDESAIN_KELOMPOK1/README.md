@@ -22,3 +22,6 @@ Rantai pasok pangan tradisional di Indonesia masih panjang dan tidak efisien, ya
 * **Agen / Admin:** Mengelola ketersediaan stok, memvalidasi muatan penjemputan, dan memproses pencairan dana.
 
 ## 🚀 Fitur Utama (Functional Requirements)
+**Pencatatan Usaha Multimoda & Monitoring Stok**
+   * Pencatatan pemasukan dan pengeluaran harian melalui input **Manual**, **Suara (*Voice-to-Bookkeeping*)**, dan **Foto (*Scan Nota*)**.
+   * Dilengkapi fitur monitoring stok warung dan rapor penjualan berkala.
