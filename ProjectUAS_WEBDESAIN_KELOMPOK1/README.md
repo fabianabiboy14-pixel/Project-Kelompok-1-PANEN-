@@ -12,10 +12,17 @@ Rantai pasok pangan tradisional di Indonesia masih panjang dan tidak efisien, ya
 ## 🎯 Tujuan Usaha & Sasaran Pengguna
 
 ### Tujuan Utama
-1. Pemberdayaan UMKM pangan.
-2. Meningkatkan ketahanan usaha warung tradisional.
-3. Menciptakan keadilan dalam rantai pasok.
-4. Membantu UMKM naik kelas melalui laporan catatan usaha yang siap pakai.
+1. Mempermudah proses belanja stok barang (*Panen*) bagi pemilik warung secara digital.
+2. Meningkatkan efisiensi dan transparansi harga komoditas pangan.
+3. Membantu UMKM naik kelas melalui laporan catatan keuangan usaha yang rapi dan siap pakai.
+
+### Sasaran Pengguna
+* **Warung / Pengecer UMKM:** Pemilik warung sembako atau kelontong yang berbelanja stok pangan dan mengelola pembukuan usaha.
+* **Pemasok / Agen:** Pihak penyedia komoditas pangan yang menawarkan produknya di dalam katalog platform.
+
+### Sasaran Pengguna
+* **Warung / Pengecer UMKM:** Pemilik warung sembako atau kelontong yang berbelanja stok pangan dan mengelola pembukuan usaha.
+* **Pemasok / Agen:** Pihak penyedia komoditas pangan yang menawarkan produknya di dalam katalog platform.
 
 ### Arsitektur Dual-Interface (Pengguna Sasaran)
 * **Warung / Pengecer UMKM (via Aplikasi Web/Mobile PANEN):** Membandingkan harga, melakukan pembelian kolektif, memantau stok, dan mencatat pembukuan harian secara ringan di *smartphone*.
