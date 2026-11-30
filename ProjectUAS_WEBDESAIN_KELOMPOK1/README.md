@@ -28,3 +28,9 @@ Rantai pasok pangan tradisional di Indonesia masih panjang dan tidak efisien, ya
 **Sistem Pembayaran Escrow & Riwayat Transaksi**
    * Dana pembayaran warung ditahan sementara secara aman (*escrow*) dan otomatis cair ke petani setelah truk penjemput memvalidasi muatan.
    * Otomatis membentuk rekam jejak transaksi digital yang dapat diunduh sebagai bukti kelayakan pengajuan kredit bank.
+
+## 🚫 Batasan Ruang Lingkup (Out of Scope)
+* **Manajemen Armada Logistik Internal:** Tidak membangun pelacakan GPS mandiri (menggunakan integrasi API mitra logistik kargo pihak ketiga).
+* **Penyaluran Pinjaman Langsung:** Platform hanya menyediakan laporan keuangan untuk syarat pengajuan kredit ke bank, bukan bertindak sebagai pemberi pinjaman.
+* **Fitur Tambahan Lain:** Pengiriman gabungan komunitas dan sistem *badge & quality grading*.
+
