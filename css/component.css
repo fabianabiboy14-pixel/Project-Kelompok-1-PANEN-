@@ -257,3 +257,15 @@ input {
   font-weight: var(--fw-bold);
 }
 
+.navbar-actions { display: flex; gap: 14px; }
+
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-full);
+  background: var(--color-income-bg);
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
