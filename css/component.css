@@ -59,8 +59,8 @@
 }
 
 /* Filter & Grid */
-main {
-  padding: 114px 20px;
+main.homepage-main {
+  padding: 0;
 }
 
 .filter {
