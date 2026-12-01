@@ -34,8 +34,7 @@ Rantai pasok pangan tradisional di Indonesia masih panjang dan tidak efisien, ya
 
 4. **Kisah Sukses Mitra**
    * Halaman/bagian khusus yang menampilkan testimoni dan cerita inspiratif dari para pemilik warung maupun pemasok yang usahanya berkembang setelah menggunakan KulaKita.
-
+   
 ## 🚫 Batasan Ruang Lingkup (Out of Scope)
 * **Penyaluran Pinjaman Langsung:** Platform hanya menyediakan laporan catatan keuangan sebagai syarat pengajuan kredit ke pihak bank, bukan bertindak sebagai lembaga pemberi pinjaman.
 * **Armada Logistik Internal:** Tidak membangun sistem pelacakan GPS armada mandiri (menggunakan layanan pengiriman/mitra logistik pihak ketiga).
-
