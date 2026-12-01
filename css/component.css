@@ -233,3 +233,27 @@ input {
   top: 0;
   z-index: 1000;
 }
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navbar-logo img { height: 36px; display: block; }
+.navbar-menu { display: flex; gap: 56px; }
+
+.nav-item {
+  font-size: var(--fs-paragraph-2);
+  font-weight: var(--fw-medium);
+  color: var(--text-muted);
+}
+
+.nav-item.active,
+.nav-item:hover {
+  color: var(--color-primary);
+  font-weight: var(--fw-bold);
+}
+
