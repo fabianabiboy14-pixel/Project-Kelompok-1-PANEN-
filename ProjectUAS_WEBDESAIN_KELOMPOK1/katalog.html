@@ -1,14 +1,87 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PANEN - Katalog Sembako</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/designsystem.css">
+  <link rel="stylesheet" href="../css/katalog.css">
 </head>
 <body>
-    <h2>Selamat datang di halaman web kami!</h2>
-    <h2>Ini adalah contoh halaman HTML sederhana.</h2>
-    <h2>Terima kasih telah mengunjungi situs kami.</h2>
-    
+
+  <!-- Hero -->
+  <section class="hero">
+    <span class="badge">SOLUSI PASOKAN SEMBAKO B2B TERBAIK</span>
+    <h1>Pasokan Sembako & Hasil Tani Segar Langsung ke Warung</h1>
+    <p class="text-muted">Pantau stok barang otomatis, dapatkan harga grosir terbaik tanpa perantara, dan nikmati pengiriman cepat langsung ke pintu toko Anda seperti Bu Ningsih!.</p>
+    <div class="hero-btn">
+      <a href="#produk" class="btn btn-primary">Pesan Sekarang</a>
+      <a href="#produk" class="btn btn-primary">Lihat Katalog Sembako</a>
+    </div>
+  </section>
+
+  <!-- Keunggulan -->
+  <div class="info-bar">
+    <span>Jaminan Harga Transparan</span>
+    <span>Pengiriman Tepat Waktu</span>
+    <span>10.000 Warung Terlibat</span>
+  </div>
+
+  <!-- Katalog -->
+  <main id="produk" class="container">
+    <div class="filter">
+      <div class="baris">
+        <span class="text-muted">Urutkan:</span>
+        <button class="chip aktif">Semua Produk</button>
+        <button class="chip">Sayuran</button>
+        <button class="chip">Buah</button>
+        <button class="chip">Bumbu</button>
+      </div>
+      <div class="baris-bawah">
+        <div class="baris">
+          <button class="chip aktif">Semua</button>
+          <button class="chip chip-terlaris">Terlaris</button>
+        </div>
+        <input type="search" placeholder="Filter nama produk...">
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <span class="tag">SEGAR</span>
+        <button class="plus">+</button>
+        <img src="../AssetImage/wortel.jpg" alt="Wortel">
+        <div class="isi">
+          <h3>Wortel Berastagi</h3>
+          <p class="text-muted">Grosir per 5 kg</p>
+          <p class="harga">Rp 45.000</p>
+        </div>
+      </div>
+
+      <div class="kartu">
+        <span class="tag">SEGAR</span>
+        <button class="plus">+</button>
+        <img src="../AssetImage/kentang.jpg" alt="Kentang">
+        <div class="isi">
+          <h3>Kentang Dieng</h3>
+          <p class="text-muted">Grosir per 5 kg</p>
+          <p class="harga">Rp 68.000</p>
+        </div>
+      </div>
+
+      <div class="kartu">
+        <span class="tag">SEGAR</span>
+        <button class="plus">+</button>
+        <img src="../AssetImage/kentang-2.jpg" alt="Kentang Grade A">
+        <div class="isi">
+          <h3>Kentang Grade A</h3>
+          <p class="text-muted">Grosir per 10 kg</p>
+          <p class="harga">Rp 130.000</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
 </body>
 </html>
