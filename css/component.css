@@ -224,3 +224,48 @@ input {
     grid-template-columns: 1fr;
   }
 }
+
+/* Navbar */
+.navbar {
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navbar-logo img { height: 36px; display: block; }
+.navbar-menu { display: flex; gap: 56px; }
+
+.nav-item {
+  font-size: var(--fs-paragraph-2);
+  font-weight: var(--fw-medium);
+  color: var(--text-muted);
+}
+
+.nav-item.active,
+.nav-item:hover {
+  color: var(--color-primary);
+  font-weight: var(--fw-bold);
+}
+
+.navbar-actions { display: flex; gap: 14px; }
+
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-full);
+  background: var(--color-income-bg);
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
