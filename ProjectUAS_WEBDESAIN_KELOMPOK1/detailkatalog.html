@@ -128,13 +128,43 @@
               </table>
             </section>
 
-          </div>
-          </section>
-        </section>
+            <hr>
 
-            
-            
-    </main>
+            <section arial-label="Pemesanan"
+            <div>
+              <div>
+                <button type="button" id="btn-kurang" aria-label="Kurangi Jumlah pack">&minus</button>
+                <div>
+                  <span id="qty-value">25</span>
+                  <span>pack</span>
+                </div>
+                <button type="button" id="btn-tambah" aria-label="Tambah Jumlah pack">&plus</button>
+                <div>
+
+                </div>
+                <span>Subtotal Pesanan:</span>
+                <strong id="subtotal-value">Rp 340.000</strong>
+                </div>
+              </div>
+
+          </div>
+          <button type="button" id="btn-keranjang">
+            <span>&#128722;</span>
+            <span>Keranjang</span>
+          </button>
+
+          <button type="button" id="btn-beli-sekarang">
+            <span>&#9889;</span>
+            <span>Beli Sekarang</span>
+            </button>
+          </div>
+            </section>
+            </section>
+          </main>
+
+          <div id="toast-notifikasi" role="status" aria-live="politate" hidden></div>
+
+          <script src="script.js"></script>
   
 </body>
 </html>
