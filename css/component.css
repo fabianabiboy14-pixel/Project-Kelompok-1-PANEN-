@@ -446,9 +446,15 @@ main.homepage-main {
   flex-direction: column;
 }
 
-card-produk-top {
+.card-produk-top {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   margin-bottom: 20px;
+}
+
+.produk-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
 }
