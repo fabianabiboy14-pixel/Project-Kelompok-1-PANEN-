@@ -315,3 +315,7 @@ input {
 font-size: var(--fs-label-1);
 color:var(--text-muted);
 }
+
+.footer-links a:hover {
+  color: var(--color-primary);
+}
