@@ -369,3 +369,20 @@ main.homepage-main {
   background-color: var(--color-bg-tint);
   padding: 88px 0;
 }
+
+.eyebrow {
+  display: block;
+  font-size: var(--fs-label-2);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.section-header-split {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  margin-bottom: 40px;
+}
