@@ -23,17 +23,6 @@
   transition: transform 0.2s ease;
 }
 
-.navbar-action .icon-btn {
-  width: 42px;
-  height: 42px;
-  border-radius: var(--radius-full);
-  background: var(--color-income-bg);
-  color: var(--text-main);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
 /* Hero */
 .hero {
   background: var(--color-bg-tint);
@@ -435,4 +424,13 @@ main.homepage-main {
   display:grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
+}
+
+.card-produk {
+  background-color: var(--color-white);
+  border: 1px solid #C6E6BD;
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
 }
