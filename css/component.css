@@ -355,3 +355,7 @@ color:var(--text-muted);
     gap: 32px;
   }
 }
+
+main.homepage-main {
+  padding:0;
+}
