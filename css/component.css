@@ -359,3 +359,13 @@ color:var(--text-muted);
 main.homepage-main {
   padding:0;
 }
+
+.section-putih {
+  background-color: var(--color-white);
+  padding: 88px 0;
+}
+
+.section-hijau {
+  background-color: var(--color-bg-tint);
+  padding: 88px 0;
+}
