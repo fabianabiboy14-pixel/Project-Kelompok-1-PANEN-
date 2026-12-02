@@ -464,3 +464,25 @@ main.homepage-main {
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
+
+.card-produk {
+  background-color: var(--color-white);
+  border: 1px solid #C6E6BD;
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-produk-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.produk-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
