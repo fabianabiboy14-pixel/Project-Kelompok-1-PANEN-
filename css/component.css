@@ -19,6 +19,20 @@
   gap: 16px;
 }
 
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  user-select: none;
+}
+
+.brand-emblem {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
 /* Hero */
 .hero {
   background: var(--color-bg-tint);
