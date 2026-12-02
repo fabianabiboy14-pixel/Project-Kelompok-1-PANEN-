@@ -1,5 +1,13 @@
 /* katalog CSS */
-
+/* Header & Navigasi */
+.site-header {
+  width: 100%;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0; 
+  z-index: 30;
+}
 /* Hero */
 .hero {
   background: var(--color-bg-tint);
