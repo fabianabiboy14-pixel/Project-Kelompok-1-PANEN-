@@ -319,3 +319,11 @@ color:var(--text-muted);
 .footer-links a:hover {
   color: var(--color-primary);
 }
+
+.footer-bottom {
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+  padding: 20px 24px;
+  font-size: var(--fs-label-2);
+  color: var(--text-muted);
+}
