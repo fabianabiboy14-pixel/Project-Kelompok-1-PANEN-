@@ -297,3 +297,9 @@ input {
   color: var(--text-muted);
 }
 
+.footer-links h4 {
+  font-size: var(--fs-label-2);
+  font-weight: var(--fw-bold);
+  color: var(--text-main);
+  margin-bottom: 16px;
+}
