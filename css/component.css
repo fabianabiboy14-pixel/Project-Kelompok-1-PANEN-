@@ -386,3 +386,18 @@ main.homepage-main {
   gap: 32px;
   margin-bottom: 40px;
 }
+
+.section-header-split h2,
+.section-header-split h2,
+.testi-kiri h2 {
+  font-size: var(--fs-heading);
+  font-weight: var(--fw-bold);
+  line-height: 1.3;
+}
+
+.header-desc {
+  max-width: 360px;
+  text-align: right;
+  font-size: var(--fs-label-1);
+  color: var(--text-muted);
+}
