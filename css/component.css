@@ -310,3 +310,8 @@ input {
   flex-direction: column;
   gap: 10px;
 }
+
+.footer-links a {
+font-size: var(--fs-label-1);
+color:var(--text-muted);
+}
