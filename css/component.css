@@ -9,16 +9,6 @@
   z-index: 30;
 }
 
-.header-inner {
-  max-width: 1152px;
-  margin: 0 auto;
-  padding: 0 16px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
 .brand-logo {
   display: inline-flex;
   align-items: center;
