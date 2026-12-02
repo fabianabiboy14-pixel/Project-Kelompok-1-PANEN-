@@ -336,6 +336,19 @@ input {
   height: 16px;
 }
 
+.gallery-dots {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background-color: rgba(0, 0, 0, 0.15);
+}
+
 @media (max-width: 768px) {
   .grid {
     grid-template-columns: 1fr;
