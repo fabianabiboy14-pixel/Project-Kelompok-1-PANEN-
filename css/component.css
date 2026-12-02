@@ -413,3 +413,15 @@ main.homepage-main {
   color: var(--text-muted);
   font-size: var(--fs-paragraph-2);
 }
+
+.grid-4 {
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.grid-3 {
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
