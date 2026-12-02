@@ -366,3 +366,73 @@ color:var(--text-muted);
     gap: 32px;
   }
 }
+
+main.homepage-main {
+  padding:0;
+}
+
+.section-putih {
+  background-color: var(--color-white);
+  padding: 88px 0;
+}
+
+.section-hijau {
+  background-color: var(--color-bg-tint);
+  padding: 88px 0;
+}
+
+.eyebrow {
+  display: block;
+  font-size: var(--fs-label-2);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.section-header-split {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.section-header-split h2,
+.section-header-split h2,
+.testi-kiri h2 {
+  font-size: var(--fs-heading);
+  font-weight: var(--fw-bold);
+  line-height: 1.3;
+}
+
+.header-desc {
+  max-width: 360px;
+  text-align: right;
+  font-size: var(--fs-label-1);
+  color: var(--text-muted);
+}
+
+.section-header-center {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 48px;
+}
+
+.section-header-center p {
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: var(--fs-paragraph-2);
+}
+
+.grid-4 {
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.grid-3 {
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
