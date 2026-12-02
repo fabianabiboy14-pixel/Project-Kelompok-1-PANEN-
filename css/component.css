@@ -434,3 +434,10 @@ main.homepage-main {
   display: flex;
   flex-direction: column;
 }
+
+card-produk-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
