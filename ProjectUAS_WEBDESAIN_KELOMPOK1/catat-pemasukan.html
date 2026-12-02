@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catatan PANEN</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/component.css">
+
+</head>
+<body>
+  <header class="navbar">
+  <div class="navbar-container">
+    
+    <a href="index.html" class="navbar-logo">
+      <img src="../AssetImage/LOGO.jpg" alt="Logo PANEN">
+    </a>
+
+    <!-- Menu Tengah (pindahkan kata 'active' sesuai halaman) -->
+    <nav class="navbar-menu">
+      <a href="index.html" class="nav-item">Beranda</a>
+      <a href="katalog.html" class="nav-item">Katalog</a>
+      <a href="catatan.html" class="nav-item active">Catatan</a>
+      <a href="kisah-mitra.html" class="nav-item">Kisah Sukses Mitra</a>
+    </nav>
+
+    <!-- Ikon Kanan -->
+    <div class="navbar-actions">
+      <a href="detailkatalog.html" class="icon-btn" aria-label="Keranjang">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+      </a>
+      <a href="profile.html" class="icon-btn" aria-label="Profil">
+        </a>
+
+        <main>
+    <section>
+      <div>
+        
+        <div>
+          <a href="catatan.html" title="Kembali ke Catatan">←</a>
+          <span>↗</span>
+          
+          <div>
+            <h1>Catat Penjualan Harian</h1>
+            <p>Catat Pemasukan harian dengan cepat</p>
+          </div>
+        </div>
+
+        <br><br>
+
+        <form action="catatan.html">
+          <div>
+            <label for="nama-barang">Nama Barang</label><br>
+            <input type="text" id="nama-barang" name="barang" placeholder="Kentang" required>
+          </div>
+
+          <br>
+
+          <div>
+            <label for="nominal-masuk">Nominal Pemasukan</label><br>
+            <input type="text" id="nominal-masuk" name="nominal" placeholder="Rp70.000" required>
+          </div>
+
+          <br>
+
+          <div>
+            <label for="catatan-masuk">Catatan</label><br>
+            <input type="text" id="catatan-masuk" name="keterangan" placeholder="Tambah catatan jika perlu">
+          </div>
+
+          <br><br>
+
+          <div>
+            <button type="submit">Simpan Catatan</button>
+          </div>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
