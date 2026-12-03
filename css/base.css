@@ -318,3 +318,17 @@ a {
   color: #A0A8A0;
 }
 
+.btn-full {
+  display: block;
+  width: 100%;
+  padding: 16px 28px;
+  font-size: var(--fs-paragraph-2, 16px);
+  border-radius: 12px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.form-page-wrapper .btn-full {
+  margin-top: 24px;
+}
+
