@@ -798,3 +798,16 @@ main.homepage-main {
   color: var(--text-muted);
   line-height: 1.6;
 }
+
+.footer {
+  background-color: var(--color-white);
+  border-top: 1px solid var(--color-border);
+  padding-top: 64px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 48px;
+  padding-bottom: 48px;
+}
