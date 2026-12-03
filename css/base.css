@@ -293,3 +293,28 @@ a {
   border-color: var(--color-primary, #2E7D32);
 }
 
+.wireframe-input-box label {
+  display: block;
+  font-size: var(--fs-label-2, 12px);
+  font-weight: var(--fw-medium, 500);
+  color: var(--text-muted, #667066);
+  margin-bottom: 4px;
+}
+
+.wireframe-input-box input {
+  width: 100%;
+  border: none;
+  padding: 0;
+  font-family: var(--font-main, 'Poppins', sans-serif);
+  font-size: var(--fs-paragraph-2, 16px);
+  font-weight: var(--fw-bold, 700);
+  color: var(--text-main, #1B241B);
+  background: transparent;
+  outline: none;
+}
+
+.wireframe-input-box input::placeholder {
+  font-weight: var(--fw-regular, 400);
+  color: #A0A8A0;
+}
+
