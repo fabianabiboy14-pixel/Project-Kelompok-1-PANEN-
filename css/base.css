@@ -332,3 +332,17 @@ a {
   margin-top: 24px;
 }
 
+.btn-outline-green {
+  background-color: var(--color-white, #FFFFFF);
+  color: var(--color-primary, #51B436);
+  border: 1px solid var(--color-primary, #51B436);
+}
+
+.btn-outline-green:hover {
+  background-color: var(--color-income-bg, #FFFFFF);
+}
+
+@media (max-width: 768px) {
+  .navbar-menu { display: none; }
+  .features-grid { flex-direction: column; }
+}
