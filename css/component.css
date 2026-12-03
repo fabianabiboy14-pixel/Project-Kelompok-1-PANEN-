@@ -830,3 +830,15 @@ main.homepage-main {
   color: var(--text-main);
   margin-bottom: 16px;
 }
+
+.footer-links ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a {
+  font-size: var(--fs-label-1);
+  color: var(--text-muted);
+}
