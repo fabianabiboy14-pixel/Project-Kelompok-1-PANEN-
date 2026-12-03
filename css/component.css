@@ -811,3 +811,22 @@ main.homepage-main {
   gap: 48px;
   padding-bottom: 48px;
 }
+
+.footer-brand img {
+  height: 36px;
+  width: auto;
+}
+
+.footer-brand p {
+  margin-top: 16px;
+  max-width: 300px;
+  font-size: var(--fs-label-1);
+  color: var(--text-muted);
+}
+
+.foter-links h4 {
+  font-size: var(--fs-label-2);
+  font-weight: var(--fw-bold);
+  color: var(--text-main);
+  margin-bottom: 16px;
+}
