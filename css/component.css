@@ -854,3 +854,21 @@ main.homepage-main {
   font-size: var(--fs-label-2);
   color: var(--text-muted);
 }
+
+@media (max-width: 768px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-3, .testi-split, .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .section-header-split { flex-direction: column; align-items: flex-start; }
+  .header-desc { text-align: left; }
+}
+
+@media (max-width: 540px) {
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .navbar-menu { display: none; }
+}
