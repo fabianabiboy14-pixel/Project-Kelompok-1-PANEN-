@@ -166,3 +166,17 @@ a {
   margin-bottom: 44px;
 }
 
+.features-grid {
+  display: flex;
+  gap: 24px;
+  text-align: left;
+}
+
+.feature-card {
+  flex: 1;
+  background-color: var(--color-white, #FFFFFF);
+  border: 1px solid #BCE3AE;
+  border-radius: var(--radius-lg, 16px);
+  padding: 28px 24px;
+}
+
