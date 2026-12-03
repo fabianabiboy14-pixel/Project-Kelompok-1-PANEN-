@@ -342,6 +342,18 @@ a {
   background-color: var(--color-income-bg, #FFFFFF);
 }
 
+/*HALAMAN RIWAYAT CATATAN */
+.history-date-group {
+  margin-bottom: 28px;
+}
+
+.history-date-label {
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+
+
 @media (max-width: 768px) {
   .navbar-menu { display: none; }
   .features-grid { flex-direction: column; }
