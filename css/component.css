@@ -629,3 +629,17 @@ main.homepage-main {
   height: 48px;
   object-fit: contain;
 }
+
+.status-badge {
+  font-size: var(--fs-label-3);
+  font-weight: var(--fw-medium);
+  color: var(--text-muted);
+  border: 1px solid var(--color-border);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+}
+
+.kategori {
+  font-size: var(--fs-label-2);
+  color: var(--text-muted);
+}
