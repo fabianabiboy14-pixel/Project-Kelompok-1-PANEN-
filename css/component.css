@@ -675,3 +675,12 @@ main.homepage-main {
   font-size: var(--fs-paragraph-2);
   margin-top: 12px 0 16px;
 }
+
+.star-empty {
+  color: #D9D9D9;
+}
+
+.btn-full {
+  width: 100%;
+  margin-top: auto;
+}
