@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Catatan PANEN</title>
+  <title>Catatan Pengeluaran Harian - PANEN</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/base.css">
 <link rel="stylesheet" href="../css/component.css">
-
+<link rel="stylesheet" href="../css/catatan.css">
 </head>
 <body>
+
   <header class="navbar">
   <div class="navbar-container">
-    
     <a href="index.html" class="navbar-logo">
-      <img src="../AssetImage/LOGO.jpg" alt="Logo PANEN">
+      <img src="../AssetImage/Panen Logo.png" alt="Logo PANEN">
     </a>
 
     <nav class="navbar-menu">
@@ -34,54 +34,55 @@
         </svg>
       </a>
       <a href="profile.html" class="icon-btn" aria-label="Profil">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
         </a>
+      </div>
+    </div>
+  </header>
 
-    <main>
-    <section>
-      <div>
+    <main class="form-page-wrapper">
+      <div class="form-container">
         
-        <div>
-          <a href="catatan.html" title="Kembali ke Catatan">←</a>
-
-          <span>↘</span>
-          
-          <div>
-            <h1>Catat Pengeluaran Harian</h1>
-            <p>Catat Pengeluaran harian dengan cepat</p>
+        <div class="form-top-header">
+          <a href="catatan.html" class="btn-back-circle" title="Kembali ke Catatan">&#8592;</a>
+          <div class="trend-badge-xpense">&#8600;</div>
+          <div class="form-title-box">
+            <h1 class="ts-heading fw-bold">Catat Pengeluaran Harian</h1>
+            <p class="ts-label-1 text-muted">Catat Pengeluaran harian dengan cepat</p>
           </div>
         </div>
 
         <br><br>
 
         <form action="catatan.html">
-          <div>
-            <label for="keterangan-keluar">Keterangan</label><br>
+          <div class="wireframe-input-box">
+            <label for="keterangan-keluar">Keterangan</label>
             <input type="text" id="keterangan-keluar" name="keterangan" placeholder="Operasional" required>
           </div>
 
           <br>
 
-          <div>
-            <label for="nominal-keluar">Nominal Pengeluaran</label><br>
+          <div class="wireframe-input-box">
+            <label for="nominal-keluar">Nominal Pengeluaran</label>
             <input type="text" id="nominal-keluar" name="nominal" placeholder="Rp90.000" required>
           </div>
 
           <br>
 
-          <div>
-            <label for="catatan-keluar">Catatan</label><br>
+          <div class="wireframe-input-box">
+            <label for="catatan-keluar">Catatan</label>
             <input type="text" id="catatan-keluar" name="catatan" placeholder="Tambah catatan jika perlu">
           </div>
 
           <br><br>
 
-          <div>
-            <button type="submit">Simpan Catatan</button>
-          </div>
+            <button type="submit" class="btn btn-primary btn-full">Simpan Catatan</button>
         </form>
 
       </div>
-    </section>
   </main>
 
   <br>
