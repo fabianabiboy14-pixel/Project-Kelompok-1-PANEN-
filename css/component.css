@@ -787,3 +787,14 @@ main.homepage-main {
   font-size: var(--fs-paragraph-2);
   display: block;
 }
+
+.peran-mitra {
+  font-size: var(--fs-label-2);
+  color: var(--text-muted);
+}
+
+.card-testimoni p {
+  font-size: var(--fs-label-1);
+  color: var(--text-muted);
+  line-height: 1.6;
+}
