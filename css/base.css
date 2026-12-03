@@ -371,7 +371,17 @@ a {
   border-bottom: none;
 }
 
+.history-info {
+  flex: 1;
+}
 
+.history-amount.income {
+  color: var(--color-income);
+}
+
+.history-amount.expense {
+  color: var(--color-expense);
+}
 
 @media (max-width: 768px) {
   .navbar-menu { display: none; }
