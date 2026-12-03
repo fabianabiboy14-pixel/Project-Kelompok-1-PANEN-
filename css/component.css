@@ -720,3 +720,20 @@ main.homepage-main {
   color: var(--text-main);
   font-weight: var(--fw-bold);
 }
+
+.card-tani {
+  background-color: var(--color-white);
+  border: 1px solid #C6E6BD;
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.foto-tani {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 16px;
+}
