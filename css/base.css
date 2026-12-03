@@ -125,3 +125,24 @@ a {
 /* Helper Warna Teks */
 .text-primary { color: var(--color-primary); }
 .text-muted   { color: var(--text-muted); }
+
+/*CATATAN */
+.catatan-hero {
+  background-color: var(--color-bg-tint, #F3F8F1);
+  text-align: center;
+  padding: 84px 24px;
+}
+
+.catatan-hero-content {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.catatan-hero h1 {
+  margin-bottom: 14px;
+}
+
+.catatan-hero p {
+  max-width: 520px;
+  margin: 0 auto;
+}
