@@ -793,7 +793,7 @@ main.homepage-main {
   color: var(--text-muted);
 }
 
-.card-testimoni p {
+.card-testimoni blockquote {
   font-size: var(--fs-label-1);
   color: var(--text-muted);
   line-height: 1.6;
