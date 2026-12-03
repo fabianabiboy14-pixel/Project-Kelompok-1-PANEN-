@@ -214,3 +214,21 @@ a {
   gap: 16px;
 }
 
+/* HALAMAN FORM (catat-pemasukan & catat-pengeluaran) */
+.form-page-wrapper {
+  background-color: var(--color-white, #FFFFFF);
+  padding: 56px 24px 96px;
+}
+
+.form-container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.form-top-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
