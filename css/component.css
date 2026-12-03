@@ -747,3 +747,16 @@ main.homepage-main {
 .mitra-tani {
   margin-bottom: 16px;
 }
+
+.testi-split {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.testi-kiri p {
+  margin-top: 16px;
+  color: var(--text-muted);
+  font-size: var(--fs-paragraph-2);
+}
