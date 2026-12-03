@@ -760,3 +760,17 @@ main.homepage-main {
   color: var(--text-muted);
   font-size: var(--fs-paragraph-2);
 }
+
+.card-testimoni {
+  background-color: var(--color-white);
+  border: 1px solid #C6E6BD;
+  border-radius: var(--radius-lg);
+  padding: 32px;
+}
+
+.profil-mitra {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
