@@ -253,3 +253,25 @@ a {
   background-color: var(--color-bg-tint, #F3F8F1);
 }
 
+.trend-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: var(--fw-bold, 700);
+  flex-shrink: 0;
+}
+
+.trend-badge.income {
+  background-color: var(--color-income-bg, #E8F5E9);
+  color: var(--color-income, #2E7D32);
+}
+
+.trend-badge.expense {
+  background-color: var(--color-expense-bg, #FFEBEE);
+  color: var(--color-expense, #C62828);
+}
+
