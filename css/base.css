@@ -146,3 +146,23 @@ a {
   max-width: 520px;
   margin: 0 auto;
 }
+
+.catatan-features {
+  background-color: var(--color-white, #FFFFFF);
+  padding: 72px 0 80px;
+  text-align: center;
+}
+
+.catatan-eyebrow {
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.catatan-features h2 {
+  margin-bottom: 10px;
+}
+
+.catatan-subtitle {
+  margin-bottom: 44px;
+}
+
