@@ -656,3 +656,22 @@ main.homepage-main {
   font-weight: var(--fw-bold);
   color: var(--text-main);
 }
+
+.harga-produk span,
+.harga-produk s {
+  font-size: var(--fs-label-2);
+  font-weight: var(--fw-regular);
+  color: var(--text-muted);
+}
+
+.stok-info {
+  font-size: var(--fs-label-2);
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.rating {
+  color: var(--color-profit);
+  font-size: var(--fs-paragraph-2);
+  margin-top: 12px 0 16px;
+}
