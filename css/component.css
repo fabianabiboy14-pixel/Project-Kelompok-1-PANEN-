@@ -643,3 +643,16 @@ main.homepage-main {
   font-size: var(--fs-label-2);
   color: var(--text-muted);
 }
+
+.card-produk h3,
+.card-tani h3 {
+  font-size: var(--fs-paragraph-2);
+  font-weight: var(--fw-bold);
+  margin-bottom: 4px 0 8px;
+}
+
+.harga-produk {
+  font-size: var(--fs-subheading-2);
+  font-weight: var(--fw-bold);
+  color: var(--text-main);
+}
