@@ -201,3 +201,16 @@ a {
   margin-bottom: 8px;
 }
 
+.catatan-cta-wrapper {
+  background-color: var(--color-bg-tint, #F3F8F1);
+  padding: 64px 24px;
+}
+
+.catatan-cta-box {
+  max-width: 580px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
