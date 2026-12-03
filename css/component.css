@@ -737,3 +737,13 @@ main.homepage-main {
   border-radius: var(--radius-sm);
   margin-bottom: 16px;
 }
+
+.satuan,
+.mitra-tani {
+  font-size: var(--fs-label-2);
+  color: var(--text-muted);
+}
+
+.mitra-tani {
+  margin-bottom: 16px;
+}
