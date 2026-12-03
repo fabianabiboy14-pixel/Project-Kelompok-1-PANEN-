@@ -275,3 +275,21 @@ a {
   color: var(--color-expense, #C62828);
 }
 
+.form-title-box h1 {
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.wireframe-input-box {
+  border: 1px solid var(--color-border, #D1D8D1);
+  border-radius: var(--radius-lg, 16px);
+  padding: 14px 20px;
+  margin-bottom: 16px;
+  background-color: var(--color-white, #FFFFFF);
+  transition: border-color 0.2s;
+}
+
+.wireframe-input-box:focus-within {
+  border-color: var(--color-primary, #2E7D32);
+}
+
