@@ -692,6 +692,90 @@ input {
   max-width: none;
 }
 
+.testimoni {
+  background-color: var(--color-white);
+  padding: 80px 20px;
+}
+
+.testimoni-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;   
+  gap: 40px;
+  align-items: center;             
+}
+
+.testimoni-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;               
+  border-radius: 4px;
+  display: block;
+}
+
+.testimoni-quote {
+  margin: 0 0 24px;
+  font-size: var(--fs-body, 15px);
+  line-height: 1.5;
+  text-align: justify;
+  color: var(--text-main);
+}
+
+.testimoni-name {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: var(--fw-bold);
+  color: var(--text-main);
+}
+
+.testimoni-place {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-main);
+}
+
+.info-grid {
+  max-width: 720px;
+  margin: 32px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.ceritamitra .cerita-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 20px 12px;
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.ceritamitra .cerita-card h3 {
+  font-size: var(--fs-subheading-2);
+  font-weight: var(--fw-bold);
+  color: var(--text-main);
+  line-height: 1.2;
+  margin: 0;
+  padding: 0;
+}
+
+.ceritamitra .cerita-card p {
+  font-size: var(--fs-label-1);
+  font-weight: var(--fw-regular);
+  color: var(--text-main);
+  line-height: 1.3;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+
 @media (max-width: 768px) {
   .info-grid {
     grid-template-columns: 1fr;
