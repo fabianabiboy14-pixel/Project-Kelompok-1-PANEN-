@@ -11,6 +11,37 @@
 </head>
 <body>
 
+    <header class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-logo">
+        <img src="/AssetImage/LOGO.jpg" alt="Logo PANEN">
+      </a>
+
+      <nav class="navbar-menu">
+        <a href="index.html" class="nav-item">Beranda</a>
+        <a href="katalog.html" class="nav-item active">Katalog</a>
+        <a href="catatan.html" class="nav-item">Catatan</a>
+        <a href="kisah-mitra.html" class="nav-item">Kisah Sukses Mitra</a>
+      </nav>
+
+      <div class="navbar-actions">
+        <a href="detailkatalog.html" class="icon-btn" aria-label="Keranjang">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+        </a>
+        <a href="profile.html" class="icon-btn" aria-label="Profil">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
   <!-- Hero -->
   <section class="hero">
     <span class="badge">SOLUSI PASOKAN SEMBAKO B2B TERBAIK</span>
@@ -45,143 +76,197 @@
           <button class="chip chip-terlaris">Terlaris</button>
         </div>
         <input type="search" placeholder="Filter nama produk...">
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- Baris 1, card 1 -->
+      <div class="card">
+        <button type="button" class="plus">+</button>
+        <img src="../AssetImage/Wortel.jpg" alt="Wortel">
+        <div class="isi">
+          <div class="harga-wrap">
+            <span class="harga">Rp12.500</span>
+            <span class="harga-coret">Rp10.100</span>
+          </div>
+          <h3>Wortel Berastagi Ekonomis</h3>
+          <div class="meta-bawah">
+          <span>400 - 500 gram / pack</span>
+          <span>Terjual 120</span>
+          </div>
         </div>
       </div>
 
-      <div class="grid">
-        <!-- Baris 1, card 1 -->
-        <div class="card">
-          <span class="tag">SEGAR</span>
-          <button type="button" class="plus">+</button>
-          <img src="../AssetImage/Wortel.jpg" alt="Wortel">
-          <div class="isi">
-            <div class="harga-wrap">
-              <span class="harga">Rp 45.000</span>
-              <span class="harga-coret">Rp 52.000</span>
-            </div>
-            <h3>Wortel Berastagi Ekonomis</h3>
-            <p class="text-muted">Grosir per 5 kg</p>
-            <div class="card-footer">
-              <div class="toko">
-                <span class="toko-avatar"></span>
-                <span class="toko-nama">Kedai Ekonomis</span>
-              </div>
-              <span class="badge-terjual">Terjual 120</span>
-            </div>
+      <!-- Baris 1, card 2 -->
+      <div class="card">
+        <button type="button" class="plus">+</button>
+        <img src="../AssetImage/Kentang.jpg" alt="Kentang">
+        <div class="isi">
+          <div class="harga-wrap">
+            <span class="harga">Rp16.800</span>
+            <span class="harga-coret">Rp19.500</span>
+          </div>
+          <h3>Kentang Dieng Super</h3>
+          <div class="meta-bawah">
+          <span>1 kg / pack</span>
+          <span>Terjual 215</span>
           </div>
         </div>
+      </div>
 
-        <!-- Baris 1, card 2 -->
-        <div class="card">
-          <span class="tag">SEGAR</span>
-          <button type="button" class="plus">+</button>
-          <img src="../AssetImage/Kentang.jpg" alt="Kentang">
-          <div class="isi">
-            <div class="harga-wrap">
-              <span class="harga">Rp 45.000</span>
-              <span class="harga-coret">Rp 52.000</span>
-            </div>
-            <h3>Kentang</h3>
-            <p class="text-muted">Grosir per 5 kg</p>
-            <div class="card-footer">
-              <div class="toko">
-                <span class="toko-avatar"></span>
-                <span class="toko-nama">Kedai Ekonomis</span>
-              </div>
-              <span class="badge-terjual">Terjual 100</span>
-            </div>
-          </div>
-        </div>
-  
       <!-- Baris 1, card 3 -->
-   <div class="card">
-    <span class="tag">SEGAR</span>
-    <button type="button" class="plus">+</button>
-    <img src="../AssetImage/Bayam.jpg" alt="Bayam">
-    <div class="isi">
-      <div class="harga-wrap">
-        <span class="harga">Rp 45.000</span>
-        <span class="harga-coret">Rp 52.000</span>
-      </div>
-      <h3>Bayam</h3>
-      <p class="text-muted">Grosir per 5 kg</p>
-      <div class="card-footer">
-        <div class="toko">
-          <span class="toko-avatar"></span>
-          <span class="toko-nama">Kedai Ekonomis</span>
-        </div>
-        <span class="badge-terjual">Terjual 120</span>
-      </div>
-    </div>
-  </div>
-
-        <!-- Baris 2, card 1 -->
-        <div class="card">
-          <span class="tag">SEGAR</span>
-          <button type="button" class="plus">+</button>
-          <img src="../AssetImage/Wortel.jpg" alt="Wortel">
-          <div class="isi">
-            <div class="harga-wrap">
-              <span class="harga">Rp 45.000</span>
-              <span class="harga-coret">Rp 52.000</span>
-            </div>
-            <h3>Wortel Berastagi Ekonomis</h3>
-            <p class="text-muted">Grosir per 5 kg</p>
-            <div class="card-footer">
-              <div class="toko">
-                <span class="toko-avatar"></span>
-                <span class="toko-nama">Kedai Ekonomis</span>
-              </div>
-              <span class="badge-terjual">Terjual 120</span>
-            </div>
+      <div class="card">
+        <button type="button" class="plus">+</button>
+        <img src="../AssetImage/Bawang Merah Brebes.png" alt="Bawang Merah Brebes">
+        <div class="isi">
+          <div class="harga-wrap">
+            <span class="harga">Rp18.500</span>
+            <span class="harga-coret">Rp22.000</span>
+          </div>
+          <h3>Bawang Merah Brebes</h3>
+          <div class="meta-bawah">
+          <span>500 gram / pack</span>
+          <span>Terjual 480</span>
           </div>
         </div>
+      </div>
 
-        <!-- Baris 2, card 2 -->
-        <div class="card">
-          <span class="tag">SEGAR</span>
-          <button type="button" class="plus">+</button>
-          <img src="../AssetImage/Kentang.jpg" alt="Kentang">
-          <div class="isi">
-            <div class="harga-wrap">
-              <span class="harga">Rp 45.000</span>
-              <span class="harga-coret">Rp 52.000</span>
-            </div>
-            <h3>Kentang</h3>
-            <p class="text-muted">Grosir per 5 kg</p>
-            <div class="card-footer">
-              <div class="toko">
-                <span class="toko-avatar"></span>
-                <span class="toko-nama">Kedai Ekonomis</span>
-              </div>
-              <span class="badge-terjual">Terjual 100</span>
-            </div>
+      <!-- Baris 2, card 1 -->
+      <div class="card">
+        <button type="button" class="plus">+</button>
+        <img src="../AssetImage/Bayam Hijau Hidroponik.png" alt="Bayam Hijau Hidroponik">
+        <div class="isi">
+          <div class="harga-wrap">
+            <span class="harga">Rp4.500</span>
+            <span class="harga-coret">Rp6.000</span>
+          </div>
+          <h3>Bayam Hijau Hidroponik</h3>
+          <div class="meta-bawah">
+          <span>250 gram / ikat</span>
+          <span>Terjual 250</span>
           </div>
         </div>
-  
+      </div>
+
+      <!-- Baris 2, card 2 -->
+      <div class="card">
+        <button type="button" class="plus">+</button>
+        <img src="../AssetImage/Tomat Merah Segar.png" alt="Tomat Merah Segar">
+        <div class="isi">
+          <div class="harga-wrap">
+            <span class="harga">Rp9.200</span>
+            <span class="harga-coret">Rp11.500</span>
+          </div>
+          <h3>Tomat Merah Segar</h3>
+          <div class="meta-bawah">
+          <span>500 gram / pack</span>
+          <span>Terjual 275</span>
+          </div>
+        </div>
+      </div>
+
       <!-- Baris 2, card 3 -->
-   <div class="card">
-    <span class="tag">SEGAR</span>
-    <button type="button" class="plus">+</button>
-    <img src="../AssetImage/Bayam.jpg" alt="Bayam">
-    <div class="isi">
-      <div class="harga-wrap">
-        <span class="harga">Rp 45.000</span>
-        <span class="harga-coret">Rp 52.000</span>
-      </div>
-      <h3>Bayam</h3>
-      <p class="text-muted">Grosir per 5 kg</p>
-      <div class="card-footer">
-        <div class="toko">
-          <span class="toko-avatar"></span>
-          <span class="toko-nama">Kedai Ekonomis</span>
+      <div class="card">
+        <button type="button" class="plus">+</button>
+        <img src="../AssetImage/Cabai Rawit Merah.png" alt="Cabai Rawit Merah">
+        <div class="isi">
+          <div class="harga-wrap">
+            <span class="harga">Rp24.000</span>
+            <span class="harga-coret">Rp28.500</span>
+          </div>
+          <h3>Cabai Rawit Merah</h3>
+          <div class="meta-bawah">
+          <span>250 gram / pack</span>
+          <span>Terjual 510</span>
+          </div>
         </div>
-        <span class="badge-terjual">Terjual 120</span>
+      </div>
+
+      <!-- Baris 3, card 1 -->
+      <div class="card">
+        <button type="button" class="plus">+</button>
+        <img src="../AssetImage/Bayam Hijau Hidroponik.png" alt="Bayam Hijau Hidroponik">
+        <div class="isi">
+          <div class="harga-wrap">
+            <span class="harga">Rp11.800</span>
+            <span class="harga-coret">Rp14.000</span>
+          </div>
+          <h3>Bayam Hijau Hidroponik</h3>
+          <div class="meta-bawah">
+          <span>300 gram / pack</span>
+          <span>Terjual 135</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Baris 3, card 2 -->
+      <div class="card">
+        <button type="button" class="plus">+</button>
+        <img src="../AssetImage/Bawang Putih.png" alt="Bawang Putih">
+        <div class="isi">
+          <div class="harga-wrap">
+            <span class="harga">Rp19.000</span>
+            <span class="harga-coret">Rp21.500</span>
+          </div>
+          <h3>Bawang Putih</h3>
+          <div class="meta-bawah">
+          <span>500 gram / pack</span>
+          <span>Terjual 395</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Baris 3, card 3 -->
+      <div class="card">
+        <button type="button" class="plus">+</button>
+        <img src="../AssetImage/Selada Romaine Segar.png" alt="Selada Romaine Segar">
+        <div class="isi">
+          <div class="harga-wrap">
+            <span class="harga">Rp13.600</span>
+            <span class="harga-coret">Rp15.800</span>
+          </div>
+          <h3>Selada Romaine Segar</h3>
+          <div class="meta-bawah">
+          <span>250 gram / pack</span>
+          <span>Terjual 160</span>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
+  </main>
 
-</div>
-</main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="/AssetImage/LOGO.jpg" alt="Logo PANEN">
+        <p>Platform pengadaan bahan pangan dan sembako grosir dengan kemitraan pemilik warung dan usaha kuliner harian.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>NAVIGASI</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="catatan.html">Catatan</a></li>
+          <li><a href="kisah-mitra.html">Kisah Sukses Mitra</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>DUKUNGAN MITRA</h4>
+        <ul>
+          <li><a href="#bantuan">Pusat Bantuan Warung</a></li>
+          <li><a href="#syarat">Syarat dan Ketentuan</a></li>
+          <li><a href="#privasi">Kebijakan Privasi</a></li>
+          <li><a href="#kontak">Hubungi Tim Layanan</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 PANEN Mitra Warung Indonesia. Hak Cipta Dilindungi Undang-Undang.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
