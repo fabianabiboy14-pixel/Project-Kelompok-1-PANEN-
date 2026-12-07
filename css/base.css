@@ -408,7 +408,10 @@ a {
 
 .hero h1 {
   max-width: 920px;
-  margin: 40px auto 16px;
+  margin-top: 40px;
+  margin-bottom: 16px;
+  margin-left: auto;
+  margin-right: auto;
   font-size: 48px;
   font-weight: var(--fw-bold);
   line-height: 1.5;
@@ -416,7 +419,10 @@ a {
 
 .hero p {
   max-width: 750px;
-  margin: 20px auto 56px;
+  margin-top: 20px;
+  margin-bottom: 56px;
+  margin-left: auto;
+  margin-right: auto;
   font-size: var(--fs-paragraph-2);
   line-height: 1.5;
 }
@@ -428,6 +434,7 @@ a {
   flex-wrap: wrap;
 }
 
+/* Info Bar */
 .info-bar {
   display: flex;
   justify-content: center;
@@ -440,6 +447,7 @@ a {
   color: var(--text-muted);
 }
 
+/* Filter & Grid */
 main {
   padding: 114px 20px;
 }
@@ -539,8 +547,10 @@ input {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 28px;
+  margin-bottom: 124px;
 }
 
+/* Card gaya baru */
 .card {
   position: relative;
   background: var(--color-white);
@@ -557,7 +567,14 @@ input {
   overflow: hidden;
 }
 
-.card img,
+.card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+}
+
 .card-img-wrap img {
   width: 100%;
   height: 210px;
