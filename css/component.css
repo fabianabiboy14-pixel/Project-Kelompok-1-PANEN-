@@ -329,6 +329,22 @@ input {
   color: var(--text-muted);
   margin-top: 4px;
 }
+
+.rating-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--color-profit-bg);
+  border: 1px solid #FCD34D;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-label-2);
+  white-space: nowrap;
+}
+
+.rating-pill .star {
+  color: var(--color-profit);
+}
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
