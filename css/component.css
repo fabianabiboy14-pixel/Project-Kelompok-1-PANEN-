@@ -409,6 +409,12 @@ input {
  color: var(--text-main);
 }
 
+.detail-devider {
+  boder: none;
+  border-top: 1px solid var(--color-border);
+  margin: 22px 0;
+}
+
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
