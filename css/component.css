@@ -255,15 +255,15 @@ input {
 
 /* Detail Katalog Produk */
 .detail-produk {
-  flex: 1;
-  width: 100%;
+ width: 100%;
   max-width: 1152px;
   margin: 0 auto;
-  padding:24 16px;
+  padding: 36px 24px 72px;
 }
 
+
 .product-grid {
-  display: grid;
+ display: grid;
   grid-template-columns: 1fr;
   gap: 32px;
   align-items: start;
