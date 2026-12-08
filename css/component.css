@@ -269,6 +269,48 @@ input {
   align-items: start;
 }
 
+@media (min-width: 992px) {
+  .product-grid {
+    grid-template-columns: 5fr 7fr;
+    gap: 40px;
+  }
+}
+
+.guarantee-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background-color: var(--color-income-bg);
+  border: 1px solid #BCE3AE;
+  border-radius: var(--radius-lg);
+  padding: 16px;
+}
+
+.guarantee-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-white);
+  color: var(--color-primary);
+  font-weight: var(--fw-bold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.guarantee-box h2 {
+  font-size: var(--fs-label-1);
+  font-weight: var(--fw-bold);
+  color: var(--text-main);
+  margin-bottom: 2px;
+}
+
+.guarantee-box p {
+  font-size: var(--fs-label-2);
+  color: var(--text-muted);
+}
+
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
