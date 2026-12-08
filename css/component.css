@@ -311,6 +311,24 @@ input {
   color: var(--text-muted);
 }
 
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.detail-header h1 {
+  font-size: var(--fs-subheading);
+  font-weight: var(--fw-bold);
+  color: var(--text-main);
+}
+
+.detail-sub {
+  font-size: var(--fs-label-1);
+  color: var(--text-muted);
+  margin-top: 4px;
+}
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
