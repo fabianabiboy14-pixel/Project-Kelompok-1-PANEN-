@@ -361,6 +361,21 @@ input {
   color: var(--color-border);
 }
 
+.ready-text {
+  color: var(--color-profit);
+  font-weight: var(--fw-bold);
+}
+
+.price-box {
+  margin-top: 16px;
+  background-color: var(--color-bg-tint);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
