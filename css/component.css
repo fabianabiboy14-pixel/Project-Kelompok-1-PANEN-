@@ -345,6 +345,22 @@ input {
 .rating-pill .star {
   color: var(--color-profit);
 }
+
+.stock-info {
+  margin-top: 14px;
+  font-size: var(--fs-label-1);
+  color: var(--text-muted);
+}
+
+.stock-info strong {
+  color: var(--text-main);
+}
+
+.stock-info .sep {
+  margin: 0 8px;
+  color: var(--color-border);
+}
+
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
