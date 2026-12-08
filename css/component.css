@@ -376,6 +376,39 @@ input {
   flex-wrap: wrap;
   gap: 12px;
 }
+
+.price-main {
+  font-size: var(--fs-heading-2);
+  font-weight: var(--fw-extrabold);
+  color: var(--color-primary);
+}
+
+.price-old,
+.price-unit {
+  font-size: var(--fs-label-1);
+  color: var(--text-muted);
+}
+
+.benefit-list {
+  list-style: none;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: var(--fs-label-1);
+  color: var(--text-muted);
+}
+
+.benefit-list li::before {
+  content: "●";
+  color: var(--color-primary);
+  margin-right: 10px;
+}
+
+.benefit-list li strong {
+ color: var(--text-main);
+}
+
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
