@@ -467,6 +467,16 @@ spec-table td {
   gap: 16px;
   flex-wrap: wrap;
 }
+
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-bg-tint);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 4px;
+}
+
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
