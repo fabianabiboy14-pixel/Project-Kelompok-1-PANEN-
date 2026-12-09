@@ -1089,8 +1089,8 @@ main.homepage-main {
 
 .card-testimoni {
   background-color: var(--color-white);
-  border: 1px solid #C6E6BD;
-  border-radius: var(--radius-lg);
+  border: 1px solid #9AD389;
+  border-radius: 0;
   padding: 32px;
 }
 
