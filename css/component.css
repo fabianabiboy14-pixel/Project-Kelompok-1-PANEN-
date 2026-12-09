@@ -488,6 +488,16 @@ spec-table td {
   color: var(--text-muted);
 }
 
+.subtotal-box {
+  text-align: right;
+}
+
+.subtotal-box span {
+  display: block;
+  font-size: var(--fs-label-2);
+  color: var(--text-muted);
+}
+
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
