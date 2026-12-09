@@ -1015,6 +1015,20 @@ main.homepage-main {
   margin-bottom: 20px;
 }
 
+.card-tani .harga-produk {
+  font-size: var(--fs-subheading-2);
+  font-weight: var(--fw-bold);
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.card-tani .harga-produk s {
+  font-size: var(--fs-label-2);
+  font-weight: var(--fw-regular);
+  color: var(--text-muted);
+  margin-left: 4px;
+}
+
 .satuan,
 .mitra-tani {
   font-size: var(--fs-label-2);
