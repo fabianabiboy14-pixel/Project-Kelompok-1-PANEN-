@@ -1029,14 +1029,32 @@ main.homepage-main {
   margin-left: 4px;
 }
 
-.satuan,
-.mitra-tani {
+.satuan {
   font-size: var(--fs-label-2);
   color: var(--text-muted);
+  margin-bottom: 4px;
 }
 
 .mitra-tani {
-  margin-bottom: 16px;
+  font-size: var(--fs-label-2);
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.card-tani .btn-outline {
+  background-color: var(--color-white);
+  color: var(--text-main);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-label-2);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 12px 10px;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.card-tani .btn-outline:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
 }
 
 .testi-split {
