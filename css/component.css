@@ -456,6 +456,17 @@ spec-table td {
 .spec-table tr:last-child td {
 } 
 
+.text-amber {
+  color: var(--color-profit);
+}
+
+.order-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
