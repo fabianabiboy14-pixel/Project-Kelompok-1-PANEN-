@@ -483,6 +483,11 @@ spec-table td {
   padding: 0 12px;
 }
 
+.qty-display small {
+  font-size: var(--fs-label-3);
+  color: var(--text-muted);
+}
+
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
