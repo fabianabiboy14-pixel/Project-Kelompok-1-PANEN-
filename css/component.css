@@ -990,6 +990,14 @@ main.homepage-main {
   color: var(--color-primary);
 }
 
+.header-tani {
+  margin-bottom: 60px;
+}
+
+.grid-tani {
+  gap: 24px;
+}
+
 .card-tani {
   background-color: var(--color-white);
   border: 1px solid #C6E6BD;
