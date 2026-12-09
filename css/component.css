@@ -948,9 +948,11 @@ main.homepage-main {
 
 .card-fitur {
   background-color: var(--color-white);
-  border: 1px solid #C6E6BD;
-  border-radius: var(--radius-lg);
-  padding: 32px 24px;
+  border: 1px solid #9AD389;
+  border-radius: 0;
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
 }
 
 .fitur-icon {
@@ -964,7 +966,8 @@ main.homepage-main {
 .card-fitur h3 {
   font-size: var(--fs-paragraph-1);
   font-weight: var(--fw-bold);
-  margin-bottom: 10px;
+  color: var(--text-main);
+  margin-bottom: 12px;
 }
 
 .card-fitur p {
