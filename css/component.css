@@ -1112,18 +1112,27 @@ main.homepage-main {
   font-style: normal;
   font-weight: var(--fw-bold);
   font-size: var(--fs-paragraph-2);
+  color: var(--text-main);
   display: block;
+  margin-bottom: 2px;
 }
 
 .peran-mitra {
   font-size: var(--fs-label-2);
-  color: var(--text-muted);
+  color: var(--text-main);
 }
 
 .card-testimoni blockquote {
   font-size: var(--fs-label-1);
   color: var(--text-muted);
   line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.card-testimoni .rating {
+  color: var(--color-profit);
+  font-size: var(--fs-paragraph-2);
+  margin-top: 0;
 }
 
 .footer {
