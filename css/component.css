@@ -1151,15 +1151,17 @@ main.homepage-main {
 }
 
 .footer-brand img {
-  height: 36px;
+  height: 40px;
   width: auto;
+  display: block;
 }
 
 .footer-brand p {
-  margin-top: 16px;
-  max-width: 300px;
+  margin-top: 20px;
+  max-width: 310px;
   font-size: var(--fs-label-1);
   color: var(--text-muted);
+  line-height: 1.6;
 }
 
 .foter-links h4 {
