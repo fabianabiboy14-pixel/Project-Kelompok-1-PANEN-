@@ -498,6 +498,12 @@ spec-table td {
   color: var(--text-muted);
 }
 
+.subtotal-box strong {
+  font-size: var(--fs-subheading-2);
+  font-weight: var(--fw-extrabold);
+  color: var(--text-main);
+}
+
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
