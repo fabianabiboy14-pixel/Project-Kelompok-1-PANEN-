@@ -1208,3 +1208,9 @@ main.homepage-main {
   }
   .navbar-menu { display: none; }
 }
+
+@media (max-width: 768px) {
+  .testi-split { grid-template-columns: 1fr; gap: 32px; }
+   grid-template-columns: 1fr;
+   gap: 32px;
+}
