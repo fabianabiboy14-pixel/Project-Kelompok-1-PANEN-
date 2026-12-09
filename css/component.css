@@ -415,6 +415,47 @@ input {
   margin: 22px 0;
 }
 
+.spec-title {
+  font-size: var(--fs-label-1);
+  font-weight: var(--fw-bold);
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  font-size: var(--fs-label-1);
+}
+
+.spec-table th,
+.spec-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.spec-table th {
+  font-weight: var(--fw-regular);
+  color: var(--text-muted);
+}
+
+spec-table td {
+  font-weight: right;
+  color: var(--text-main);
+}
+
+.spec-table td:nth-child(2) {
+ border-right: 1px solid var(--color-border);
+}
+
+.spec-table tr:last-child th,
+.spec-table tr:last-child td {
+} 
+
 .galery-column { display: flex; flex-direction: column; gap: 16px; }
 
 .galery-card {
