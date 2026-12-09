@@ -955,6 +955,7 @@ main.homepage-main {
   flex-direction: column;
 }
 
+.card-fitur img,
 .fitur-icon {
   width: 64px;
   height: 64px;
