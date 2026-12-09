@@ -954,9 +954,11 @@ main.homepage-main {
 }
 
 .fitur-icon {
-  width: 44px;
-  height: 44px;
-  margin-bottom: 20px;
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 28px;
 }
 
 .card-fitur h3 {
