@@ -28,11 +28,7 @@ Rantai pasok pangan tradisional di Indonesia masih panjang dan tidak efisien, ya
 2. **Keranjang & Checkout**
    * Proses pemesanan barang yang praktis mulai dari memasukkan produk ke keranjang, mengatur jumlah pesanan, hingga tahap pembayaran dan pelacakan status pesanan.
 
-3. **Pencatatan Usaha & Keuangan Warung**
-   * Fitur pembukuan harian untuk mencatat pemasukan dan pengeluaran warung secara praktis (input manual, suara, maupun *scan* nota).
-   * Dilengkapi monitoring stok serta riwayat transaksi digital yang rapi sebagai rekam jejak usaha (berguna untuk syarat pengajuan kredit bank).
-
-4. **Kisah Sukses Mitra**
+3. **Kisah Sukses Mitra**
    * Halaman/bagian khusus yang menampilkan testimoni dan cerita inspiratif dari para pemilik warung maupun pemasok yang usahanya berkembang setelah menggunakan KulaKita.
    
 ## 🚫 Batasan Ruang Lingkup (Out of Scope)

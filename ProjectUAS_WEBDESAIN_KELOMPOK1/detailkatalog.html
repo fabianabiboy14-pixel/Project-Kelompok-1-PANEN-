@@ -1,40 +1,209 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Wortel Berastagi Ekonomis - PANEN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/component.css">
 </head>
 <body>
-  <header>
-    <div>
-      <a href="#beranda>
-      <img src"logo-panen.png" alt=Logo Panen">
-    <span>PANEN</span>
-    </a>
-    </div>
 
-    <nav aria-label=""Navigasi Utama"">
-      <ul>
-        <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#katalog">Katalog</a></li>
-        <li><a href="#catatan">Catatan</a></li>
-        <li><a href="#kisah-sukses-mitra">Kisah Sukses Mitra</a></li>
-      </ul>
+  
+  <header class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-logo">
+        <img src="../AssetImage/LOGO.jpg" alt="Logo PANEN">
+      </a>
+
+      <nav class="navbar-menu" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-item">Beranda</a>
+        <a href="katalog.html" class="nav-item active">Katalog</a>
+        <a href="catatan.html" class="nav-item">Catatan</a>
+        <a href="kisahmitra.html" class="nav-item">Kisah Sukses Mitra</a>
       </nav>
 
-      <div>
-        <button type="aria-label=""Keranjang Belanja">
-          <span>&#128722;</span>
-          <span id="cart-badge">0</span>
-        </button>
-      <button type="aria-label="Akun Pengguna">
-          <span>&#128100;</span>
-          </button>
-        </span>
-        </button>
+      <div class="navbar-actions">
+        <a href="detailkatalog.html" class="icon-btn cart-btn" aria-label="Keranjang Belanja">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span id="cart-badge" class="cart-badge">0</span>
+        </a>
+        <a href="profile.html" class="icon-btn" aria-label="Akun Pengguna">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </a>
       </div>
-    </header>
+    </div>
+  </header>
+
   
-</body>
-</html>
+  <main class="detail-produk">
+    <div class="product-grid">
+
+      
+      <section class="galery-column" aria-label="Galeri dan Jaminan Produk">
+        <div class="galery-card">
+          <span class="badge-organic" aria-label="Label Produk">100% Organik</span>
+
+          <div class="gallery-actions">
+            <button type="button" id="btn-share" class="gallery-action-btn" aria-label="Bagikan Produk">&#8679;</button>
+            <button type="button" id="btn-favorit" class="gallery-action-btn" aria-label="Simpan ke Favorit">&#9825;</button>
+          </div>
+
+          <img id="product-image" class="product-photo" src="../AssetImage/Wortel.jpg" alt="Wortel Berastagi Ekonomis">
+
+          <div class="gallery-dots" role="tablist" aria-label="Slide Foto Produk">
+            <button type="button" class="dot-btn is-active" role="tab" aria-selected="true" aria-label="Foto 1" data-img="../AssetImage/Wortel.jpg"></button>
+            <button type="button" class="dot-btn" role="tab" aria-selected="false" aria-label="Foto 2" data-img="../AssetImage/Wortel.jpg"></button>
+            <button type="button" class="dot-btn" role="tab" aria-selected="false" aria-label="Foto 3" data-img="../AssetImage/Wortel.jpg"></button>
+            <button type="button" class="dot-btn" role="tab" aria-selected="false" aria-label="Foto 4" data-img="../AssetImage/Wortel.jpg"></button>
+            <button type="button" class="dot-btn" role="tab" aria-selected="false" aria-label="Foto 5" data-img="../AssetImage/Wortel.jpg"></button>
+          </div>
+        </div>
+
+        <aside class="guarantee-box" aria-label="Jaminan Kualitas">
+          <div class="guarantee-icon">&#10003;</div>
+          <div>
+            <h2>Jaminan Garansi Segar &amp; Berkualitas</h2>
+            <p>100% uang kembali, pastikan cek pesanan saat tiba jika ada kendala, hubungi CS 1 x 24 jam.</p>
+          </div>
+        </aside>
+      </section>
+
+      
+      <section class="detail-info" aria-labelledby="judul-produk">
+        <div class="detail-header">
+          <div>
+            <h1 id="judul-produk">Wortel Berastagi Ekonomis</h1>
+            <p class="detail-sub">400 - 500 gram / pack</p>
+          </div>
+
+          <div class="rating-pill" aria-label="Rating Produk">
+            <span class="star">&#9733;</span>
+            <strong>5.0</strong>
+            <span class="text-muted">(200 ulasan)</span>
+          </div>
+        </div>
+
+        <p class="stock-info">
+          Stok: <strong>500 kg</strong> <span class="sep">|</span> <span class="ready-text">Siap Kirim Hari Ini</span>
+        </p>
+
+        <section class="price-box" aria-label="Harga Produk">
+          <span class="discount-badge">-9%</span>
+          <strong class="price-main">Rp12.500</strong>
+          <del class="price-old">Rp10.100</del>
+          <span class="price-unit">/ pack (200g)</span>
+        </section>
+
+        <ul class="benefit-list">
+          <li>Baik dikonsumsi hingga <strong>19 Juni 2026 - 20 Juni 2026</strong></li>
+          <li>Gratis Retur <span class="text-muted">(bersyarat)</span></li>
+        </ul>
+
+        <hr class="detail-divider">
+
+        <section aria-labelledby="judul-spesifikasi">
+          <h2 id="judul-spesifikasi" class="spec-title">SPESIFIKASI PASOKAN</h2>
+
+          <table class="spec-table">
+            <tbody>
+              <tr>
+                <th scope="row">Kualitas</th>
+                <td><strong>Grade A</strong></td>
+                <th scope="row">Stok tersedia</th>
+                <td><strong>500 kg</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">Minimum Pembelian</th>
+                <td><strong class="text-amber">25 kg</strong></td>
+                <th scope="row">Dikirim dari</th>
+                <td><strong>Depok</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">Estimasi Sampai</th>
+                <td></td>
+                <th scope="row"></th>
+                <td><strong class="text-primary">Besok, 07.00 - 10.00 WIB</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <hr class="detail-divider">
+
+        <section class="order-section" aria-label="Pemesanan">
+          <div class="order-row">
+            <div class="qty-stepper">
+              <button type="button" id="btn-kurang" class="qty-btn" aria-label="Kurangi Jumlah pack">&minus;</button>
+              <div class="qty-display">
+                <span id="qty-value">25</span>
+                <small>pack</small>
+              </div>
+              <button type="button" id="btn-tambah" class="qty-btn" aria-label="Tambah Jumlah pack">&plus;</button>
+            </div>
+
+            <div class="subtotal-box">
+              <span>Subtotal Pesanan:</span>
+              <strong id="subtotal-value">Rp312.500</strong>
+            </div>
+          </div>
+
+          <div class="action-buttons">
+            <button type="button" id="btn-keranjang" class="btn btn-primary btn-action">
+              <span>&#128722;</span>
+              <span>Keranjang</span>
+            </button>
+
+            <button type="button" id="btn-beli-sekarang" class="btn btn-amber btn-action">
+              <span>&#9889;</span>
+              <span>Beli Sekarang</span>
+            </button>
+          </div>
+        </section>
+      </section>
+
+    </div>
+  </main>
+
+ 
+  <div id="toast-notifikasi" class="toast-container" role="status" aria-live="polite" hidden></div>
+
+  
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="../AssetImage/LOGO.jpg" alt="Logo PANEN">
+        <p>Platform pengadaan bahan pangan dan sembako grosir dengan kemitraan pemilik warung dan usaha kuliner harian.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>NAVIGASI</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="catatan.html">Catatan</a></li>
+          <li><a href="kisahmitra.html">Kisah Sukses Mitra</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>DUKUNGAN MITRA</h4>
+        <ul>
+          <li><a href="#bantuan">Pusat Bantuan Warung</a></li>
+          <li><a href="#syarat">Syarat dan Ketentuan</a></li>
+          <li><a href="#privasi">Kebijakan Privasi</a></li>
+          <li><a href="#kontak">Hubungi Tim Layanan</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2
