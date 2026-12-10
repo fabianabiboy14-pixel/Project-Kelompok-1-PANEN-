@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PANEN - Pasokan Sembako & Hasil Tani Segar</title>
 
-    <link href="preconnect" href="https://fonts.googleapis.com">
-    <link href="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/component.css">
@@ -25,7 +25,7 @@
         <a href="index.html" class="nav-item active">Beranda</a>
         <a href="katalog.html" class="nav-item">Katalog</a>
         <a href="catatan.html" class="nav-item">Catatan</a>
-        <a href="kisah-mitra.html" class="nav-item">Kisah Sukses Mitra</a>
+        <a href="kisahmitra.html" class="nav-item">Kisah Sukses Mitra</a>
       </nav>
 
       <div class="navbar-actions">
@@ -54,8 +54,8 @@
                 <h1>Pasokan Sembako & Hasil Tani Segar Langsung ke Warung</h1>
                 <p>Pantau stok barang otomatis, dapatkan harga grosir terbaik tanpa perantara, dan nikmati pengiriman cepat langsung ke pintu toko Anda seperti Bu Ningsih!.</p>
                 <div class="hero-btn">
-                    <a href="#katalog.html" class="btn btn-primary">Pesan Sekarang</a>
-                    <a href="#harga-harian" class="btn btn-primary">Lihat Katalog Sembako</a>
+                    <a href="katalog.html" class="btn btn-primary">Pesan Sekarang</a>
+                    <a href="katalog.html" class="btn btn-primary">Lihat Katalog Sembako</a>
                 </div>
             </section>
 
@@ -66,38 +66,71 @@
             </section>
 
             <section id="harga-harian" class="section-putih">
+
                 <div class="container">
-                    <div>
-                        <span class="eyebrow">HARGA HARIAN</span>
-                        <h2>Harga Hari Ini untuk Mitra Warung</h2>
+                    <div class="section-header-split">
+                        <div class="section-title-group">
+                            <span class="eyebrow">HARGA HARIAN</span>
+                            <h2>Harga Hari Ini untuk Mitra Warung</h2>
                     </div>
+
                     <p class="header-desc">
                         Harga grosir transparan tanpa biaya tersembunyi. Diperbarui setiap jam 06.00 WIB langsung dari distributor utama
                     </p>
                 </div>
 
                 <div class="grid-4">
+
                     <article class="card-produk">
                         <div class="card-produk-top">
-                            <img src="assets/icons/icon-beras.svg" alt="Ikon Beras" class="produk-icon">
+                            <img src="../AssetImage/Wheat.png" alt="Ikon Beras" class="produk-icon">
                             <span class="status-badge">Stok Cukup</span>
                         </div>
                         <span class="kategori">Bahan Pokok</span>
                         <h3>Beras Premium</h3>
-                        <p class="harga-produk">Rp12.500</p> <span>/kg</span></p>
+                        <p class="harga-produk">Rp18.150 <span>/kg</span></p>
+                        <p class="stok-info">Sisa Stok Pasar: <strong>400kg</strong></p>
                         <div class="rating">&#9733;&#9733;&#9733;&#9733;<span class="star-empty">&#9733;</span></div>
                         <button type="button" class="btn btn-primary btn-full">+ Tambah ke Pesanan</button>
                     </article>  
 
                     <article class="card-produk">
                         <div class="card-produk-top">
-                            <img src="assets/icons/icon-gula.svg" alt="Ikon Gula Pasir" class="produk-icon">
-                            <span class="kategori">Bahan Pokok</span>
-                            <h3>Gula Pasir</h3>
-                            <p class="harga-produk">Rp12.500 <span>/kg</span></p>
-                            <p class="stok-info">Sisa Stok Pasar: <strong>12kg</strong></p>
-                            <div class="rating">&#9733;&#9733;&#9733;&#9733;<span class="star-empty">&#9733;</span></div>
-                            <button type="button" class="btn btn-primary btn-full">+ Tambah ke Pesanan</button>
+                            <img src="../AssetImage/Sugar Cubes.png" alt="Ikon Gula Pasir" class="produk-icon">
+                            <span class="status-badge">Stok Cukup</span>
+                        </div>
+                        <span class="kategori">Bahan Pokok</span>
+                        <h3>Gula Pasir</h3>
+                        <p class="harga-produk">Rp20.000 <span>/kg</span></p>
+                        <p class="stok-info">Sisa Stok Pasar: <strong>300kg</strong></p>
+                        <div class="rating">&#9733;&#9733;&#9733;&#9733;<span class="star-empty">&#9733;</span></div>
+                        <button type="button" class="btn btn-primary btn-full">+ Tambah ke Pesanan</button>
+                    </article>
+
+                    <article class="card-produk">
+                        <div class="card-produk-top">
+                            <img src="../AssetImage/Olive Oil.png" alt="Minyak Goreng" class="produk-icon">
+                            <span class="status-badge">Stok Cukup</span>
+                        </div>
+                        <span class="kategori">Bahan Pokok</span>
+                        <h3>Minyak Goreng</h3>
+                        <p class="harga-produk">Rp25.000 <span>/liter</span></p>
+                        <p class="stok-info">Sisa Stok Pasar: <strong>500 liter</strong></p>
+                        <div class="rating">&#9733;&#9733;&#9733;&#9733;<span class="star-empty">&#9733;</span></div>
+                        <button type="button" class="btn btn-primary btn-full">+ Tambah ke Pesanan</button>
+                    </article>
+
+                    <article class="card-produk">
+                        <div class="card-produk-top">
+                            <img src="../AssetImage/Flour.png" alt="Tepung Terigu" class="produk-icon">
+                            <span class="status-badge">Stok Cukup</span>
+                        </div>
+                        <span class="kategori">Bahan Pokok</span>
+                        <h3>Tepung Terigu</h3>
+                        <p class="harga-produk">Rp22.000 <span>/kg</span></p>
+                        <p class="stok-info">Sisa Stok Pasar: <strong>225kg</strong></p>
+                        <div class="rating">&#9733;&#9733;&#9733;&#9733;<span class="star-empty">&#9733;</span></div>
+                        <button type="button" class="btn btn-primary btn-full">+ Tambah ke Pesanan</button>
                     </article>
                 </div>
             </section>
@@ -114,7 +147,7 @@
 
                     <div class="grid-3">
                         <article class="card-fitur">
-                            <img src="assets/icons/fitur-stok.svg" alt="card-fitur">
+                            <img src="../AssetImage/chart.png" alt="Fitur Ikon">
                             <h3>Prioritas & Otomatisasi Stok</h3>
                             <p> 
                                 Sistem mendeteksi saat stok barang kritis (misal beras sisa untuk 2 hari) dan memberikan rekomendasi Reorder 1-Klik secara presisi.
@@ -124,15 +157,17 @@
                         </article>
 
                         <article class="card-fitur">
-                            <img src="assets/icons/fitur-harga.svg" alt="fitur-icon">
+                            <img src="../AssetImage/box-search.png" alt="fitur-icon">
                             <h3>Akses Harga Termurah</h3>
                             <p>
                                 Sistem mendeteksi saat stok barang kritis (misal beras sisa untuk 2 hari) dan memberikan rekomendasi Reorder 1-Klik secara presisi.
                             </p>
+                            <hr>
+                            <a href="katalog.html" class="link-aksi">Pesan Ulang Lebih Cepat</a>
                         </article>
 
                         <article class="card-fitur">
-                        <img src="assets/icons/fitur-pesan.svg" alt="" class="fitur-icon">
+                        <img src="../AssetImage/truck-tick.png" alt="" class="fitur-icon">
                         <h3>Kemudahan Pemesanan</h3>
                         <p>
                             Sistem mendeteksi saat stok barang kritis (misal beras sisa untuk 2 hari)
@@ -147,18 +182,22 @@
 
             <section class="section-putih">
                 <div class="container">
-                    <div>
-                        <span class="eyebrow">PASOKAN PASAR</span>
-                        <h2>Rekomendasi Hasil Tani Hari Ini</h2>
+
+                    <div class="section-header-split header-tani">
+                        <div class="section-title-group">
+                         <span class="eyebrow">PASOKAN DASAR</span>
+                         <h2>Rekomendasi Hasil Tani Hari Ini</h2>
                     </div>
+
                     <p class="header-desc">
                         Sayur dan buah segar langsung dari petani lokal mitra PANEN, dengan seleksi kualitas kelas satu.
                     </p>
                 </div>
 
-                <div class="grid-4">
+                <div class="grid-4 grid-tani">
+
                     <article class="card-tani">
-                        <img src="assets/images/wortel.jpg" alt="Wortel Berastagi" class="foto-tani">
+                        <img src="../AssetImage/Wortel.jpg" alt="Wortel Berastagi" class="foto-tani">
                         <p class="harga-produk">Rp12.500 <s>Rp10.100</s></p>
                         <h3>Wortel Berastagi Ekonomi</h3>
                         <p class="satuan">400 - 500 gram / pack</p>
@@ -167,7 +206,7 @@
                     </article>
 
                     <article class="card-tani">
-                        <img src="assets/images/wortel.jpg" alt="Wortel Berastagi" class="foto-tani">
+                        <img src="../AssetImage/Wortel.jpg" alt="Wortel Berastagi" class="foto-tani">
                         <p class="harga-produk">Rp12.500 <s>Rp10.100</s></p>
                         <h3>Wortel Berastagi Ekonomis</h3>
                         <p class="satuan">400 - 500 gram / pack</p>
@@ -176,7 +215,7 @@
                     </article>
 
                     <article class="card-tani">
-                        <img src="assets/images/wortel.jpg" alt="Wortel Berastagi" class="foto-tani">
+                        <img src="../AssetImage/Wortel.jpg" alt="Wortel Berastagi" class="foto-tani">
                         <p class="harga-produk">Rp12.500 <s>Rp10.100</s></p>
                         <h3>Wortel Berastagi Ekonomis</h3>
                         <p class="satuan">400 - 500 gram / pack</p>
@@ -185,7 +224,7 @@
                     </article>
 
                     <article class="card-tani">
-                        <img src="assets/images/wortel.jpg" alt="Wortel Berastagi" class="foto-tani">
+                        <img src="../AssetImage/Wortel.jpg" alt="Wortel Berastagi" class="foto-tani">
                         <p class="harga-produk">Rp12.500 <s>Rp10.100</s></p>
                         <h3>Wortel Berastagi Ekonomis</h3>
                         <p class="satuan">400 - 500 gram / pack</p>
@@ -193,11 +232,13 @@
                         <button type="button" class="btn btn-outline btn-full">Tambah ke Pesanan</button>
                     </article>
                 </div>
+                
             </div>
-            </section>
+        </section>
 
             <section id="kisah-mitra" class="section-hijau">
                 <div class="container testi-split">
+                <div class="testi-kiri">
                     <span class="eyebrow">KISAH SUKSES MITRA</span>
                     <h2>"Sejak Pakai PANEN, Stok Warung Tidak Pernah Kosong Lagi!</h2>
                     <p>
@@ -207,28 +248,33 @@
 
                 <article class="card-testimoni">
                     <div class="profil-mitra">
-                        <img src="assets/icons/avatar-user.svg" alt="Bu Ningsih" class="avatar">
+                        <img src="../AssetImage/buNingsih.jpg" alt="Bu Ningsih" class="avatar">
                         <div>
                             <cite class="nama-mitra">Bu Ningsih</cite>
                             <p class="peran-mitra">Pemilik Warung Kelontong (Jakarta Selatan)</p>
                         </div>
                     </div>
+
                     <blockquote>
                         “Dulu saya harus bangun jam 3 pagi ke pasar grosir hanya untuk beli stok beras
                         dan minyak. Sekarang tinggal buka aplikasi PANEN, stok beras terpantau otomatis,
                         dan harga grosirnya jujur banget. Pengiriman sampai langsung di depan warung!”
                     </blockquote>
+                    
                     <div class="rating">&#9733;&#9733;&#9733;&#9733;<span class="star-empty">&#9733;</span></div>
                 </article>
+
             </div>
         </section>
     </main>
 
     <footer class="footer">
-    <div class="footer-grid">
+     <div class="footer-grid">
       <div class="footer-brand">
         <img src="../AssetImage/LOGO.jpg" alt="Logo PANEN">
-        <p>Platform pengadaan bahan pangan dan sembako grosir dengan kemitraan pemilik warung dan usaha kuliner harian.</p>
+        <p>
+            Platform pengadaan bahan pangan dan sembako grosir dengan kemitraan pemilik warung dan usaha kuliner harian.
+        </p>
       </div>
 
       <div class="footer-links">
@@ -237,7 +283,7 @@
           <li><a href="index.html">Beranda</a></li>
           <li><a href="katalog.html">Katalog</a></li>
           <li><a href="catatan.html">Catatan</a></li>
-          <li><a href="kisah-mitra.html">Kisah Sukses Mitra</a></li>
+          <li><a href="kisahmitra.html">Kisah Sukses Mitra</a></li>
         </ul>
       </div>
 
@@ -247,7 +293,7 @@
           <li><a href="#bantuan">Pusat Bantuan Warung</a></li>
           <li><a href="#syarat">Syarat dan Ketentuan</a></li>
           <li><a href="#privasi">Kebijakan Privasi</a></li>
-          <li><a href="kontak">Hubungi Tim Layanan</a></li>
+          <li><a href="#kontak">Hubungi Tim Layanan</a></li>
         </ul>
       </div>
     </div>
@@ -256,7 +302,5 @@
       <p>&copy; 2026 PANEN Mitra Warung Indonesia. Hak Cipta Dilindungi Undang-Undang.</p>
     </div>
   </footer>
-
-
-
+  
     </body>
