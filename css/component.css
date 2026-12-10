@@ -570,10 +570,10 @@ input {
   }
 }
 
-/* Navbar */
+
 .navbar {
-  background: var(--color-white);
-  border-bottom: 1px solid var(--color-border);
+  background: var(--color-white, #ffffff);
+  border-bottom: 1px solid var(--color-border, #e5e7eb);
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -587,32 +587,95 @@ input {
   align-items: center;
   justify-content: space-between;
 }
-.navbar-logo img { height: 36px; display: block; }
-.navbar-menu { display: flex; gap: 56px; }
+
+.navbar-logo img {
+  height: 36px;
+  display: block;
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 56px;
+}
 
 .nav-item {
-  font-size: var(--fs-paragraph-2);
-  font-weight: var(--fw-medium);
-  color: var(--text-muted);
+  font-size: var(--fs-paragraph-2, 14px);
+  font-weight: var(--fw-medium, 500);
+  color: var(--text-muted, #6b7280);
+  text-decoration: none;
 }
 
 .nav-item.active,
 .nav-item:hover {
-  color: var(--color-primary);
-  font-weight: var(--fw-bold);
+  color: var(--color-primary, #65b32e);
+  font-weight: var(--fw-bold, 700);
 }
 
-.navbar-actions { display: flex; gap: 14px; }
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
 
 .icon-btn {
   width: 42px;
   height: 42px;
-  border-radius: var(--radius-full);
-  background: var(--color-income-bg);
-  color: var(--text-main);
+  border-radius: var(--radius-full, 999px);
+  background: var(--color-income-bg, #eff8eb);
+  color: var(--text-main, #1f2937);
+  border: none;
   display: flex;
   align-items: center;
   justify-content: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.cart-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.cart-dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: -28px;
+  width: 240px;
+  min-height: 110px;
+  background-color: #ffffff;
+  border: 1px solid #86c959;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1001;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: all 0.2s ease;
+}
+
+.cart-dropdown p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.cart-wrapper:hover .cart-dropdown,
+.cart-wrapper:focus-within .cart-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+@media (max-width: 540px) {
+  .navbar-menu {
+    display: none;
+  }
 }
 
 .footer {
