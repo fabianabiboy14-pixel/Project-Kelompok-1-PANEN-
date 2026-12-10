@@ -1,27 +1,5 @@
 /* katalog CSS */
 /* Header & Navigasi */
-.site-header {
-  width: 100%;
-  background-color: var(--color-white);
-  border-bottom: 1px solid var(--color-border);
-  position: sticky;
-  top: 0; 
-  z-index: 30;
-}
-
-.brand-logo {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  user-select: none;
-}
-
-.brand-emblem {
-  width: 32px;
-  height: 32px;
-  flex-shrink: 0;
-  transition: transform 0.2s ease;
-}
 
 .navbar-action .icon-btn {
   width: 42px;
@@ -410,7 +388,7 @@ input {
 }
 
 .detail-devider {
-  border: none;
+  boder: none;
   border-top: 1px solid var(--color-border);
   margin: 22px 0;
 }
@@ -451,6 +429,10 @@ spec-table td {
 .spec-table td:nth-child(2) {
  border-right: 1px solid var(--color-border);
 }
+
+.spec-table tr:last-child th,
+.spec-table tr:last-child td {
+} 
 
 .text-amber {
   color: var(--color-profit);
@@ -944,63 +926,43 @@ main.homepage-main {
 
 .card-fitur {
   background-color: var(--color-white);
-  border: 1px solid #9AD389;
-  border-radius: 0;
-  padding: 40px 28px;
-  display: flex;
-  flex-direction: column;
+  border: 1px solid #C6E6BD;
+  border-radius: var(--radius-lg);
+  padding: 32px 24px;
 }
 
-.card-fitur img,
 .fitur-icon {
-  width: 64px;
-  height: 64px;
-  object-fit: contain;
-  object-position: left center;
-  margin-bottom: 28px;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 20px;
 }
 
 .card-fitur h3 {
   font-size: var(--fs-paragraph-1);
   font-weight: var(--fw-bold);
-  color: var(--text-main);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .card-fitur p {
   font-size: var(--fs-label-1);
   color: var(--text-muted);
-  line-height: 1.6;
 }
 
 .card-fitur hr {
   border: none;
   border-top: 1px solid var(--color-border);
-  margin-top: 40px;
-  margin-bottom: 16px;
+  margin-top: 24px 0 16px;
 }
 
 .link-aksi {
-  font-size: var(--fs-label-1);
+  font-size: var(--fs-label-2);
   color: var(--text-main);
   font-weight: var(--fw-bold);
 }
 
-.link-aksi:hover {
-  color: var(--color-primary);
-}
-
-.header-tani {
-  margin-bottom: 60px;
-}
-
-.grid-tani {
-  gap: 24px;
-}
-
 .card-tani {
   background-color: var(--color-white);
-  border: 1px solid #9AD389;
+  border: 1px solid #C6E6BD;
   border-radius: var(--radius-lg);
   padding: 16px;
   display: flex;
@@ -1009,179 +971,115 @@ main.homepage-main {
 
 .foto-tani {
   width: 100%;
-  height: 145px;
+  height: 140px;
   object-fit: cover;
-  border-radius: 0;
-  margin-bottom: 20px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 16px;
 }
 
-.card-tani .harga-produk {
-  font-size: var(--fs-subheading-2);
-  font-weight: var(--fw-bold);
-  color: var(--text-main);
-  margin-bottom: 6px;
-}
-
-.card-tani .harga-produk s {
-  font-size: var(--fs-label-2);
-  font-weight: var(--fw-regular);
-  color: var(--text-muted);
-  margin-left: 4px;
-}
-
-.satuan {
-  font-size: var(--fs-label-2);
-  color: var(--text-muted);
-  margin-bottom: 4px;
-}
-
+.satuan,
 .mitra-tani {
   font-size: var(--fs-label-2);
   color: var(--text-muted);
-  margin-bottom: 18px;
 }
 
-.card-tani .btn-outline {
-  background-color: var(--color-white);
-  color: var(--text-main);
-  font-weight: var(--fw-bold);
-  font-size: var(--fs-label-2);
-  border: 1px solid var(--color-border);
-  border-radius: 4px;
-  padding: 12px 10px;
-  transition: border-color 0.2s ease, color 0.2s ease;
-}
-
-.card-tani .btn-outline:hover {
-  border-color: var(--color-primary);
-  color: var(--color-primary);
+.mitra-tani {
+  margin-bottom: 16px;
 }
 
 .testi-split {
   display: grid;
-  grid-template-columns: 1fr 1.15fr;
+  grid-template-columns: 1fr 1.1fr;
   align-items: center;
-  gap: 56px;
-}
-
-.testi-kiri .eyebrow {
-  display: block;
-  font-size: var(--fs-label-1);
-  font-weight: var(--fw-medium);
-  letter-spacing: 0.04em;
-  color: var(--text-main);
-  margin-bottom: 12px;
-}
-
-.testi-kiri h2 {
-  font-size: var(--fs-heading);
-  font-weight: var(--fw-bold);
-  color: var(--text-main);
-  line-height: 1.3;
-  margin-bottom: 16px;
+  gap: 48px;
 }
 
 .testi-kiri p {
- font-size: var(--fs-paragraph-2);
+  margin-top: 16px;
   color: var(--text-muted);
-  line-height: 1.6;
+  font-size: var(--fs-paragraph-2);
 }
 
 .card-testimoni {
   background-color: var(--color-white);
-  border: 1px solid #9AD389;
-  border-radius: 0;
+  border: 1px solid #C6E6BD;
+  border-radius: var(--radius-lg);
   padding: 32px;
 }
 
 .profil-mitra {
   display: flex;
   align-items: center;
-  gap: 16px;
-  margin-bottom: 24px;
+  gap: 14px;
+  margin-bottom: 16px;
 }
 
 .avatar {
   width: 48px;
   height: 48px;
   border-radius: var(--radius-full);
-  object-fit: cover;
 }
 
 .nama-mitra {
   font-style: normal;
   font-weight: var(--fw-bold);
   font-size: var(--fs-paragraph-2);
-  color: var(--text-main);
   display: block;
-  margin-bottom: 2px;
 }
 
 .peran-mitra {
   font-size: var(--fs-label-2);
-  color: var(--text-main);
+  color: var(--text-muted);
 }
 
 .card-testimoni blockquote {
   font-size: var(--fs-label-1);
   color: var(--text-muted);
   line-height: 1.6;
-  margin-bottom: 24px;
-}
-
-.card-testimoni .rating {
-  color: var(--color-profit);
-  font-size: var(--fs-paragraph-2);
-  margin-top: 0;
 }
 
 .footer {
-  background-color: #F8FCF7;
-  border-top: 1px solid #C6E6BD;
+  background-color: var(--color-white);
+  border-top: 1px solid var(--color-border);
   padding-top: 64px;
 }
 
 .footer-grid {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 32px 64px;
   display: grid;
   grid-template-columns: 1.6fr 1fr 1fr;
   gap: 48px;
+  padding-bottom: 48px;
 }
 
 .footer-brand img {
-  height: 40px;
+  height: 36px;
   width: auto;
-  display: block;
 }
 
 .footer-brand p {
-  margin-top: 20px;
-  max-width: 310px;
+  margin-top: 16px;
+  max-width: 300px;
   font-size: var(--fs-label-1);
   color: var(--text-muted);
-  line-height: 1.6;
 }
 
 .foter-links h4 {
-  font-size: var(--fs-label-1);
+  font-size: var(--fs-label-2);
   font-weight: var(--fw-bold);
   color: var(--text-main);
-  margin-bottom: 20px;
+  margin-bottom: 16px;
 }
 
 .footer-links ul {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
 }
 
 .footer-links a {
   font-size: var(--fs-label-1);
   color: var(--text-muted);
-  transition: color 0.2s ease;
 }
 
 .footer-links a:hover {
@@ -1189,20 +1087,11 @@ main.homepage-main {
 }
 
 .footer-bottom {
-  background-color: var(--color-white);
-  border-top: 1px solid #C6E6BD;
+  border-top: 1px solid var(--color-border);
   text-align: center;
-  padding: 24px 32px;
-  font-size: var(--fs-label-1);
+  padding: 20px 24px;
+  font-size: var(--fs-label-2);
   color: var(--text-muted);
-}
-
-@media (max-width: 768px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 32px;
-    padding: 0 24px 48px;
-  }
 }
 
 @media (max-width: 768px) {
@@ -1221,11 +1110,4 @@ main.homepage-main {
     grid-template-columns: 1fr;
   }
   .navbar-menu { display: none; }
-}
-
-@media (max-width: 768px) {
-  .testi-split { 
-   grid-template-columns: 1fr;
-   gap: 32px;
-  }
 }
