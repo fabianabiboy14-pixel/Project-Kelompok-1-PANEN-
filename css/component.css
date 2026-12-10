@@ -388,7 +388,7 @@ input {
 }
 
 .detail-devider {
-  boder: none;
+  border: none;
   border-top: 1px solid var(--color-border);
   margin: 22px 0;
 }
@@ -429,10 +429,6 @@ spec-table td {
 .spec-table td:nth-child(2) {
  border-right: 1px solid var(--color-border);
 }
-
-.spec-table tr:last-child th,
-.spec-table tr:last-child td {
-} 
 
 .text-amber {
   color: var(--color-profit);
