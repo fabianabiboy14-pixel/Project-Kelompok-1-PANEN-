@@ -892,8 +892,7 @@ spec-table td {
 @media (max-width: 768px) {
   .navbar-menu { display: none; }
   .features-grid { flex-direction: column; }
-=======
-
+}
 .navbar {
   background: var(--color-white, #ffffff);
   border-bottom: 1px solid var(--color-border, #e5e7eb);
@@ -1432,8 +1431,6 @@ main.homepage-main {
     grid-template-columns: 1fr;
   }
   .navbar-menu { display: none; }
-<<<<<<< Updated upstream
-=======
 }
 
 @media (max-width: 768px) {
@@ -1982,5 +1979,4 @@ main {
   .grid {
     grid-template-columns: 1fr;
   }
->>>>>>> Stashed changes
 }
