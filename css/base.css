@@ -694,150 +694,52 @@ body {
   .features-grid { flex-direction: column; }
 }
 
+:root {
+  --color-primary: #51B436;
+  --color-primary-dark: #3F9120;
+  --color-bg-tint: #F3F8F1;
+  --color-white: #FFFFFF;
+  --color-border: #E2E8E2;
 
-/* --- KATALOG --- */
-.hero {
-  background: var(--color-bg-tint);
-  text-align: center;
-  padding: 140px 20px 145px;
+  --color-profit: #F59E0B;
+
+  --text-main: #1E241E;
+  --text-muted: #666666;
+
+  --font-main: "Poppins", sans-serif;
+  --fs-subheading-2: 20px;
+  --fs-paragraph-2: 16px;
+  --fs-label-1: 14px;
+  --fs-label-2: 12px;
+
+  --fw-bold: 700;
+  --fw-semibold: 600;
+  --fw-medium: 500;
+  --fw-regular: 400;
+
+  --radius-sm: 8px;
 }
 
-.badge {
-  display: inline-block;
-  background: var(--color-primary);
-  color: var(--color-white);
-  font-size: var(--fs-paragraph-2);
-  font-weight: var(--fw-medium);
-  padding: 10px 32px;
-  border-radius: 14px;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-.hero h1 {
-  max-width: 920px;
-  margin-top: 40px;
-  margin-bottom: 16px;
-  margin-left: auto;
-  margin-right: auto;
-  font-size: 48px;
-  font-weight: var(--fw-bold);
-  line-height: 1.5;
-}
-
-.hero p {
-  max-width: 750px;
-  margin-top: 20px;
-  margin-bottom: 56px;
-  margin-left: auto;
-  margin-right: auto;
-  font-size: var(--fs-paragraph-2);
-  line-height: 1.5;
-}
-
-.hero-btn {
-  display: flex;
-  gap: 12px;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-/* Info Bar */
-.info-bar {
-  display: flex;
-  justify-content: center;
-  gap: 56px;
-  flex-wrap: wrap;
-  padding: 40px 200px;
-  background: #FBFFF9;
-  border-top: 1px solid var(--color-border);
-  font-size: var(--fs-paragraph-2);
-  color: var(--text-muted);
-}
-
-/* Filter & Grid */
-main {
-  padding: 114px 20px;
-}
-
-.filter {
-  margin-top: 60px;
-  margin-bottom: 48px;
-}
-
-.baris {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-  flex-wrap: wrap;
-  margin-bottom: 12px;
-}
-
-.baris .text-muted {
-  color: var(--text-main);
-  font-size: var(--fs-label-1);
-  font-weight: var(--fw-semibold);
-}
-
-.baris-bawah {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  width: 100%;
-}
-
-.baris-bawah .baris {
-  margin-bottom: 0;
-  flex-wrap: nowrap;
-}
-
-.baris-bawah input[type="search"] {
-  margin-left: auto;
-  width: 260px;
-  max-width: 100%;
-  padding: 8px 16px;
+body {
+  font-family: var(--font-main);
   font-size: var(--fs-label-1);
   font-weight: var(--fw-regular);
-  font-family: var(--font-main);
   color: var(--text-main);
-  background: var(--color-white);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  outline: none;
+  background-color: var(--color-white);
+  line-height: 1.5;
 }
 
-.baris-bawah input[type="search"]::placeholder {
-  color: var(--text-muted);
-}
-
-.baris-bawah input[type="search"]:focus {
-  border-color: var(--color-primary);
-}
-
-.chip {
-  padding: 6px 18px;
-  border: 1px solid #EBEBEB;
-  background: #F6FBEF;
-  color: var(--text-main);
-  font-family: var(--font-main);
-  font-size: var(--fs-label-1);
-  font-weight: var(--fw-medium);
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-.chip-terlaris {
-  background: var(--color-white);
-  color: var(--text-main);
-  border-color: var(--color-border);
-  border-radius: var(--radius-sm);
-}
-
-.chip.aktif,
-.chip-terlaris.aktif {
-  background: var(--color-primary);
-  color: var(--color-white);
-  border-color: var(--color-primary);
-  font-weight: var(--fw-semibold);
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
 input {
@@ -849,291 +751,109 @@ input {
   border-radius: var(--radius-sm);
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
-  margin-bottom: 124px;
+.text-muted {
+  color: var(--text-muted);
 }
 
-/* Card gaya baru */
-.card {
-  position: relative;
-  background: var(--color-white);
-  border: 1px solid var(--color-border);
-  border-radius: 16px;
-  padding: 16px;
-  overflow: hidden;
-}
-
-.card-img-wrap {
-  position: relative;
-  width: 100%;
-  border-radius: 12px;
-  overflow: hidden;
-}
-
-.card img {
-  width: 100%;
-  height: 210px;
-  object-fit: cover;
-  display: block;
-  border-radius: 12px;
-}
-
-.card-img-wrap img {
-  width: 100%;
-  height: 210px;
-  object-fit: cover;
-  display: block;
-  border-radius: 12px;
-}
-
-.tag {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  background: var(--color-profit);
-  color: var(--color-white);
+/* Tombol umum */
+.btn {
+  display: inline-block;
+  padding: 13px 28px;
+  border-radius: var(--radius-sm);
   font-family: var(--font-main);
-  font-size: var(--fs-label-2);
-  font-weight: var(--fw-bold);
-  padding: 6px 16px;
-  border-radius: 14px;
-}
-
-.plus {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  width: 34px;
-  height: 34px;
-  padding: 0;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--color-white);
-  color: var(--color-primary);
-  border: 1.5px solid var(--color-primary);
-  border-radius: 8px;
-  font-family: var(--font-main);
-  font-size: 22px;
-  font-weight: var(--fw-medium);
-  line-height: 1;
+  font-size: var(--fs-label-1);
+  font-weight: var(--fw-semibold);
+  text-align: center;
   cursor: pointer;
 }
 
-.plus:hover {
-  background: var(--color-primary);
+.btn-primary {
+  background-color: var(--color-primary);
   color: var(--color-white);
+  border: 1px solid var(--color-primary);
 }
 
-.isi {
-  padding: 16px 4px 4px;
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
 }
 
-.harga-wrap {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-}
-
-.harga {
-  color: var(--text-main);
-  font-size: var(--fs-subheading-2);
-  font-weight: var(--fw-bold);
-}
-
-.harga-coret {
-  color: var(--text-muted);
-  font-size: var(--fs-label-1);
-  font-weight: var(--fw-regular);
-  text-decoration: line-through;
-}
-
-.isi h3 {
-  margin-top: 8px;
-  font-size: var(--fs-subheading-2);
-  font-weight: var(--fw-bold);
-  color: var(--text-main);
-}
-
-.meta-bawah {
-  margin-top: 8px;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  color: var(--text-muted);
-  font-size: var(--fs-label-1);
-}
-
-@media (max-width: 768px) {
-  .grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* --- KISAH MITRA --- */
-.info-grid {
-  max-width: 720px;
-  margin: 32px auto 0;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  align-items: start;
-}
-
-.hero .info-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 6px;
-  padding: 20px 12px;
+.btn-outline {
   background-color: var(--color-white);
-  border: 1.5px solid var(--color-primary);
-  border-radius: var(--radius-lg);
-  text-align: center;
+  color: var(--text-muted);
+  border: 1px solid var(--color-border);
 }
 
-.hero .info-card h3 {
-  font-size: var(--fs-subheading-2);
-  font-weight: var(--fw-bold);
-  color: var(--text-main);
-  line-height: 1.2;
+:root {
+  --color-primary: #51B436;
+  --color-primary-dark: #3F9120;
+  --color-bg-tint: #F3F8F1;
+  --color-white: #FFFFFF;
+  --color-border: #E2E8E2;
+
+  --text-main: #1E241E;
+  --text-muted: #666666;
+
+  --font-main: "Poppins", sans-serif;
+  --fs-subheading-2: 20px;
+  --fs-paragraph-2: 16px;
+  --fs-label-1: 14px;
+  --fs-label-2: 12px;
+  --fs-body: 15px;
+
+  --fw-bold: 700;
+  --fw-semibold: 600;
+  --fw-medium: 500;
+  --fw-regular: 400;
+
+  --radius-sm: 8px;
+  --radius-lg: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-.hero .info-card p {
+body {
+  font-family: var(--font-main);
   font-size: var(--fs-label-1);
   font-weight: var(--fw-regular);
   color: var(--text-main);
-  line-height: 1.3;
-  margin: 0;
-  padding: 0;
-  max-width: none;
-}
-
-.testimoni {
   background-color: var(--color-white);
-  padding: 80px 20px;
-}
-
-.testimoni-inner {
-  max-width: 720px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;   
-  gap: 40px;
-  align-items: center;             
-}
-
-.testimoni-photo {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;               
-  border-radius: 4px;
-  display: block;
-}
-
-.testimoni-quote {
-  margin: 0 0 24px;
-  font-size: var(--fs-body, 15px);
   line-height: 1.5;
-  text-align: justify;
-  color: var(--text-main);
 }
 
-.testimoni-name {
-  margin: 0 0 4px;
-  font-size: 16px;
-  font-weight: var(--fw-bold);
-  color: var(--text-main);
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
-.testimoni-place {
-  margin: 0;
-  font-size: 12px;
-  color: var(--text-main);
+.text-muted {
+  color: var(--text-muted);
 }
 
-.info-grid {
-  max-width: 720px;
-  margin: 32px auto 0;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  align-items: start;
-}
-
-.ceritamitra {
-  background-color: var(--color-white);
-  padding: 64px 20px 80px;
+/* Tombol umum */
+.btn {
+  display: inline-block;
+  padding: 13px 28px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-main);
+  font-size: var(--fs-label-1);
+  font-weight: var(--fw-semibold);
   text-align: center;
-  border-radius: var(--radius-lg);
-  font-size: var(--fs-label-2);
-  background: var(--color-bg-tint);
-  margin-bottom: 100px;
+  cursor: pointer;
 }
 
-.ceritamitra .text-muted,
-.ceritamitra > p {
-  margin: 0 auto 40px;
-  text-align: center;
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: 1px solid var(--color-primary);
 }
 
-.ceritamitra .ceritamitra-label {
-  display: block;
-  margin: 0;
-  font-size: var(--fs-label-2);
-  text-align: center;
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
 }
 
-.ceritamitra h2 {
-  font-size: var(--fs-subheading-2);
-  font-weight: var(--fw-bold);
-  color: var(--text-main);
-  margin: 8px 0 12px;
-}
-
-.ceritamitra .cerita-grid {
-  max-width: 1000px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-}
-
-.ceritamitra .cerita-card {
-  display: flex;
-  flex-direction: column;
-  align-items: left;   
-  justify-content: left;
-  gap: 4px;                 
-  padding: 24px;
-  background-color: var(--color-white);
-  border: 1.5px solid var(--color-primary);
-  border-radius: var(--radius-lg);
-  text-align: left;
-}
-
-.ceritamitra .cerita-card h3 {
-  margin: 0;
-  font-size: 16px;
-  line-height: 1.3;
-}
-
-.ceritamitra .cerita-card p {
-  margin: 0;
-  max-width: none;
-  font-size: 13px;
-  line-height: 1.4;
-}
-
-@media (max-width: 768px) {
-  .info-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-}
